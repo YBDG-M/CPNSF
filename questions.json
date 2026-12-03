@@ -1,0 +1,3457 @@
+[
+ {
+  "id": 1,
+  "cat": "TWK",
+  "stem": "Dasar negara Pancasila pertama kali dibahas dalam sidang resmi lembaga ...",
+  "options": {
+   "A": "PPKI",
+   "B": "Konstituante",
+   "C": "BPUPKI",
+   "D": "KNIP",
+   "E": "MPRS"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": "HAFALAN",
+  "steps": [
+   "Kata kunci: dasar negara, sidang resmi pertama.",
+   "Coret PPKI (mengesahkan UUD), KNIP, MPRS, Konstituante (dibentuk kemudian)."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "TWK_TANGGAL"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 2,
+  "cat": "TWK",
+  "stem": "Rapat RT memutuskan jadwal ronda. Pak Dika tidak setuju, tetapi keputusan sudah diambil melalui musyawarah. Sikap yang sesuai sila keempat adalah ...",
+  "options": {
+   "A": "hadir hanya jika jadwalnya cocok",
+   "B": "mengajak warga lain mengabaikan jadwal",
+   "C": "menolak ikut ronda sampai usulnya diterima",
+   "D": "membuat jadwal sendiri untuk kelompoknya",
+   "E": "melaksanakan keputusan dan menyampaikan usul perbaikan pada rapat berikutnya"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": "TRIK",
+  "steps": [
+   "Sila 4, kata kunci: musyawarah.",
+   "Coret opsi yang menolak, mengabaikan, atau membuat aturan sendiri."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "TWK_KASUS",
+   "TWK_SILA"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 3,
+  "cat": "TWK",
+  "stem": "Panitia lomba desa memberi kesempatan yang sama kepada semua warga tanpa melihat suku dan agama, serta membagi bantuan sesuai kebutuhan. Pembagian bantuan sesuai kebutuhan terutama mencerminkan sila ...",
+  "options": {
+   "A": "pertama",
+   "B": "keempat",
+   "C": "kelima",
+   "D": "ketiga",
+   "E": "kedua dan keempat"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": "TRIK + HAFALAN",
+  "steps": [
+   "Fokus pada yang ditanya: bantuan sesuai kebutuhan.",
+   "Kata kunci sila 5: pemerataan dan kesejahteraan."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "TWK_KASUS",
+   "TWK_SILA"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 4,
+  "cat": "TWK",
+  "stem": "Menurut UUD 1945 Pasal 1 ayat (2), kedaulatan berada di tangan rakyat dan dilaksanakan ...",
+  "options": {
+   "A": "sepenuhnya oleh MPR",
+   "B": "menurut ketetapan pemerintah",
+   "C": "oleh Presiden",
+   "D": "menurut Undang-Undang Dasar",
+   "E": "oleh DPR dan DPD"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": "HAFALAN",
+  "steps": [
+   "Ingat Pasal 1 ayat (2) setelah amandemen.",
+   "Jebakan: 'sepenuhnya oleh MPR' adalah rumusan lama."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "TWK_PASAL"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 5,
+  "cat": "TWK",
+  "stem": "Lembaga yang berwenang menguji undang-undang terhadap UUD 1945 adalah ...",
+  "options": {
+   "A": "Mahkamah Konstitusi",
+   "B": "Dewan Perwakilan Rakyat",
+   "C": "Komisi Yudisial",
+   "D": "Badan Pemeriksa Keuangan",
+   "E": "Mahkamah Agung"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": "HAFALAN",
+  "steps": [
+   "UU diuji terhadap UUD: MK.",
+   "Coret MA (menguji peraturan di bawah UU), KY, DPR, BPK."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "TWK_LEMBAGA"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 6,
+  "cat": "TWK",
+  "stem": "Presiden Indonesia memegang jabatan selama lima tahun dan sesudahnya ...",
+  "options": {
+   "A": "tidak dapat dipilih kembali",
+   "B": "dapat dipilih kembali tanpa batas",
+   "C": "dapat dipilih kembali untuk dua kali masa jabatan",
+   "D": "dapat diperpanjang oleh DPR",
+   "E": "dapat dipilih kembali dalam jabatan yang sama untuk satu kali masa jabatan"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": "HAFALAN",
+  "steps": [
+   "Pasal 7: lima tahun, dipilih kembali satu kali.",
+   "Coret 'tanpa batas', 'dua kali', dan 'diperpanjang DPR'."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "TWK_PASAL"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 7,
+  "cat": "TWK",
+  "stem": "Berikut ini merupakan tujuan negara dalam Pembukaan UUD 1945, KECUALI ...",
+  "options": {
+   "A": "melindungi segenap bangsa Indonesia",
+   "B": "memajukan kesejahteraan umum",
+   "C": "ikut melaksanakan ketertiban dunia",
+   "D": "mencerdaskan kehidupan bangsa",
+   "E": "memperluas wilayah kekuasaan negara"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": "TRIK + HAFALAN",
+  "steps": [
+   "Cek perintah: KECUALI.",
+   "Coret empat tujuan di alinea 4. Sisanya (memperluas wilayah) adalah jawaban."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "T_PERINTAH",
+   "TWK_PEMBUKAAN"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 8,
+  "cat": "TWK",
+  "stem": "Bentuk negara yang menurut Pasal 37 ayat (5) tidak dapat diubah adalah ...",
+  "options": {
+   "A": "Negara Kesatuan Republik Indonesia",
+   "B": "negara federal",
+   "C": "kerajaan konstitusional",
+   "D": "konfederasi",
+   "E": "negara serikat"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": "HAFALAN",
+  "steps": [
+   "Kata kunci: tidak dapat diubah, yaitu NKRI."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "TWK_PASAL"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 9,
+  "cat": "TWK",
+  "stem": "Semboyan Bhinneka Tunggal Ika berasal dari kitab ...",
+  "options": {
+   "A": "Pararaton",
+   "B": "Negarakertagama karya Mpu Prapanca",
+   "C": "Bharatayuddha karya Mpu Sedah",
+   "D": "Sutasoma karya Mpu Tantular",
+   "E": "Arjunawiwaha karya Mpu Kanwa"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": "HAFALAN",
+  "steps": [
+   "Pasangan hafalan: Sutasoma dan Mpu Tantular."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Pilar Negara",
+  "tricks": [],
+  "budget": 40
+ },
+ {
+  "id": 10,
+  "cat": "TWK",
+  "stem": "Di sebuah kantor, pegawai dari daerah berbeda sering berkelompok sesuai asalnya sehingga kerja tim terganggu. Tindakan yang paling memperkuat persatuan adalah ...",
+  "options": {
+   "A": "membiarkan karena itu urusan pribadi",
+   "B": "melarang penggunaan bahasa daerah di mana pun",
+   "C": "mengutamakan kelompok yang paling banyak",
+   "D": "memisahkan ruang kerja berdasarkan daerah asal",
+   "E": "membentuk tim kerja campuran dengan tujuan bersama"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": "TRIK",
+  "steps": [
+   "Yang ditanya: persatuan.",
+   "Coret pemisahan, larangan, pengutamaan mayoritas, dan pembiaran."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "TWK_KASUS",
+   "TWK_SILA"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 11,
+  "cat": "TWK",
+  "stem": "Dekrit Presiden 5 Juli 1959 antara lain menetapkan ...",
+  "options": {
+   "A": "pembentukan PPKI",
+   "B": "berlakunya Konstitusi RIS",
+   "C": "berlakunya kembali UUD 1945",
+   "D": "amandemen pertama UUD 1945",
+   "E": "pembubaran BPUPKI"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": "HAFALAN",
+  "steps": [
+   "5 Juli 1959: kembali ke UUD 1945."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Pilar Negara",
+  "tricks": [
+   "TWK_TANGGAL"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 12,
+  "cat": "TWK",
+  "stem": "Dua toko menjual barang serupa. Rani memilih produk dalam negeri yang mutunya baik dan ikut memberi masukan kepada pembuatnya. Sikap Rani menunjukkan ...",
+  "options": {
+   "A": "nasionalisme melalui dukungan pada kemajuan produk bangsa",
+   "B": "fanatisme kedaerahan",
+   "C": "sikap boros",
+   "D": "kepentingan golongan di atas bangsa",
+   "E": "penolakan terhadap semua budaya asing"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": "TRIK",
+  "steps": [
+   "Yang dilakukan Rani: mendukung produk bangsa.",
+   "Coret sikap ekstrem, golongan, boros, dan kedaerahan."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Nasionalisme",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 13,
+  "cat": "TWK",
+  "stem": "Atlet Indonesia diminta pindah membela negara lain dengan bayaran besar menjelang kejuaraan. Ia memilih tetap membela Indonesia. Nilai yang paling menonjol adalah ...",
+  "options": {
+   "A": "individualisme",
+   "B": "efisiensi",
+   "C": "sukuisme",
+   "D": "konsumerisme",
+   "E": "nasionalisme"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": "TRIK",
+  "steps": [
+   "Cerita: kepentingan bangsa diutamakan daripada uang.",
+   "Itu nasionalisme."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Nasionalisme",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 14,
+  "cat": "TWK",
+  "stem": "Contoh sikap nasionalisme di era digital adalah ...",
+  "options": {
+   "A": "menyebarkan kabar belum jelas demi membela negara",
+   "B": "mempromosikan budaya Indonesia dengan informasi yang akurat",
+   "C": "menghina budaya bangsa lain",
+   "D": "menolak semua teknologi dari luar",
+   "E": "hanya berteman dengan orang sedaerah"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": "TRIK",
+  "steps": [
+   "Coret hoaks, hinaan, penolakan total, dan eksklusif kedaerahan.",
+   "Sisakan yang positif dan akurat."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Nasionalisme",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 15,
+  "cat": "TWK",
+  "stem": "Konferensi Asia Afrika tahun 1955 diselenggarakan di ...",
+  "options": {
+   "A": "Bogor",
+   "B": "Bandung",
+   "C": "Yogyakarta",
+   "D": "Surabaya",
+   "E": "Jakarta"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": "HAFALAN",
+  "steps": [
+   "Konferensi Asia Afrika: Bandung."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Nasionalisme",
+  "tricks": [
+   "TWK_TANGGAL"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 16,
+  "cat": "TWK",
+  "stem": "Sumpah Pemuda 28 Oktober 1928 menegaskan satu tanah air, satu bangsa, dan ...",
+  "options": {
+   "A": "menjunjung bahasa persatuan, bahasa Indonesia",
+   "B": "satu pemerintahan daerah",
+   "C": "satu agama",
+   "D": "satu partai politik",
+   "E": "satu adat istiadat"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": "HAFALAN",
+  "steps": [
+   "Urutan: tanah air, bangsa, bahasa."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Nasionalisme",
+  "tricks": [
+   "TWK_TANGGAL"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 17,
+  "cat": "TWK",
+  "stem": "Bendahara diminta atasan membuat kuitansi fiktif agar sisa anggaran habis. Tindakan yang tepat adalah ...",
+  "options": {
+   "A": "membuatnya lalu membagi uang secara merata",
+   "B": "membuatnya karena perintah atasan",
+   "C": "membuatnya asalkan nilainya kecil",
+   "D": "menolak dengan sopan, menjelaskan aturannya, dan melapor lewat saluran resmi bila dipaksa",
+   "E": "meminta rekan lain yang membuatnya"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": "TRIK",
+  "steps": [
+   "Yang ditanya: integritas.",
+   "Coret semua opsi yang tetap membuat kuitansi fiktif."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Integritas",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 18,
+  "cat": "TWK",
+  "stem": "Seorang pegawai menyadari laporannya yang sudah dikirim berisi angka keliru. Sikap berintegritas adalah ...",
+  "options": {
+   "A": "menunggu sampai ada yang menemukan",
+   "B": "mengubah data pendukung agar cocok",
+   "C": "segera memberi tahu penerima dan mengirim perbaikan",
+   "D": "menyalahkan sistem pencatatan",
+   "E": "menghapus laporan tanpa kabar"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": "TRIK",
+  "steps": [
+   "Coret menunggu, menyalahkan, dan menutupi.",
+   "Pilih jujur dan segera memperbaiki."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Integritas",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 19,
+  "cat": "TWK",
+  "stem": "Vendor mengirim hadiah kepada petugas pengadaan saat proses pemilihan berlangsung. Petugas seharusnya ...",
+  "options": {
+   "A": "menerima karena tidak meminta",
+   "B": "menyimpannya sampai proses selesai",
+   "C": "menerima lalu membaginya kepada tim",
+   "D": "menerima jika nilainya wajar menurut vendor",
+   "E": "menolak atau mengembalikannya dan melaporkannya sesuai ketentuan gratifikasi"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": "TRIK",
+  "steps": [
+   "Hadiah saat proses pengadaan adalah gratifikasi.",
+   "Coret semua yang menerima atau menyimpan."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Integritas",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 20,
+  "cat": "TWK",
+  "stem": "Konsistensi sebagai wujud integritas paling tampak ketika seseorang ...",
+  "options": {
+   "A": "mengubah sikap mengikuti mayoritas",
+   "B": "disiplin hanya saat ada pimpinan",
+   "C": "berjanji banyak agar dipercaya",
+   "D": "bertindak sesuai ucapan dan aturan, baik diawasi maupun tidak",
+   "E": "taat jika ada imbalan"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": "TRIK",
+  "steps": [
+   "Kata kunci integritas: konsisten.",
+   "Coret yang bergantung pada pengawasan, imbalan, atau mayoritas."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Integritas",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 21,
+  "cat": "TWK",
+  "stem": "Siswa melihat teman menyontek dan diajak ikut. Sikap yang paling tepat adalah ...",
+  "options": {
+   "A": "menolak, mengingatkan secara baik, dan memberi tahu guru bila berlanjut",
+   "B": "meminta imbalan agar diam",
+   "C": "ikut agar tidak dijauhi",
+   "D": "membiarkan lalu menyebarkannya di media sosial",
+   "E": "memarahi teman di depan kelas"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": "TRIK",
+  "steps": [
+   "Coret ikut curang, mempermalukan, dan meminta imbalan."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Integritas",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 22,
+  "cat": "TWK",
+  "stem": "Pasal UUD 1945 yang menyatakan hak dan kewajiban warga negara dalam upaya pembelaan negara adalah ...",
+  "options": {
+   "A": "Pasal 36",
+   "B": "Pasal 31 ayat (1)",
+   "C": "Pasal 33 ayat (3)",
+   "D": "Pasal 27 ayat (3)",
+   "E": "Pasal 29 ayat (2)"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": "HAFALAN",
+  "steps": [
+   "Bela negara: Pasal 27 ayat (3)."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Bela Negara",
+  "tricks": [
+   "TWK_PASAL"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 23,
+  "cat": "TWK",
+  "stem": "Wujud bela negara yang dapat dilakukan petugas kesehatan di daerah terpencil adalah ...",
+  "options": {
+   "A": "meninggalkan tugas untuk ikut unjuk rasa",
+   "B": "hanya melayani warga yang dikenal",
+   "C": "melayani warga dengan sungguh-sungguh sesuai profesinya",
+   "D": "meminta pindah ke kota sebelum bertugas",
+   "E": "menunggu penugasan militer"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": "TRIK",
+  "steps": [
+   "Bela negara sesuai profesi.",
+   "Coret meninggalkan tugas, pilih kasih, dan menunda."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Bela Negara",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 24,
+  "cat": "TWK",
+  "stem": "Warga menerima pesan berisi kabar bohong yang berpotensi memicu kerusuhan. Peran bela negara yang tepat adalah ...",
+  "options": {
+   "A": "membalas dengan kabar tandingan karangan sendiri",
+   "B": "memeriksa kebenarannya, tidak meneruskan, dan melaporkannya ke kanal resmi",
+   "C": "mendiamkan meski keluarga menyebarkannya",
+   "D": "meneruskan agar orang waspada",
+   "E": "mendatangi pengirim bersama massa"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": "TRIK",
+  "steps": [
+   "Coret meneruskan, mengarang, diam, dan main hakim sendiri."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Bela Negara",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 25,
+  "cat": "TWK",
+  "stem": "Menjaga ketahanan pangan keluarga dan lingkungan dengan memanfaatkan lahan kosong secara sah merupakan bentuk ...",
+  "options": {
+   "A": "monopoli",
+   "B": "peran aktif warga dalam ketahanan negara",
+   "C": "sikap apatis",
+   "D": "separatisme",
+   "E": "diskriminasi"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": "TRIK",
+  "steps": [
+   "Tindakannya positif untuk ketahanan.",
+   "Coret istilah bermakna negatif."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Bela Negara",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 26,
+  "cat": "TWK",
+  "stem": "Ancaman nonmiliter terhadap negara ditunjukkan oleh ...",
+  "options": {
+   "A": "pendudukan wilayah oleh tentara asing",
+   "B": "blokade armada perang",
+   "C": "pengeboman oleh pesawat tempur negara lain",
+   "D": "serangan siber yang melumpuhkan layanan publik",
+   "E": "invasi pasukan asing"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": "TRIK",
+  "steps": [
+   "Kata kunci: nonmiliter.",
+   "Coret pasukan, pesawat tempur, armada, dan pendudukan."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Bela Negara",
+  "tricks": [
+   "TWK_KASUS"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 27,
+  "cat": "TWK",
+  "stem": "Kalimat yang efektif adalah ...",
+  "options": {
+   "A": "Para peserta-peserta diharapkan hadir tepat waktu.",
+   "B": "Para peserta diharapkan hadir tepat waktu.",
+   "C": "Bagi para peserta diharapkan agar supaya hadir tepat waktu.",
+   "D": "Peserta-peserta semua diharapkan untuk dapat bisa hadir.",
+   "E": "Kepada peserta diharap hadir tepat pada waktunya sekali."
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": "TRIK",
+  "steps": [
+   "Coret kata ganda: peserta-peserta, agar supaya, dapat bisa."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Bahasa Negara",
+  "tricks": [
+   "TWK_BAHASA"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 28,
+  "cat": "TWK",
+  "stem": "Penulisan kata baku seluruhnya terdapat pada ...",
+  "options": {
+   "A": "apotik, praktek, resiko",
+   "B": "apotek, praktek, risiko",
+   "C": "apotek, praktik, risiko",
+   "D": "apotik, praktik, resiko",
+   "E": "apotek, praktik, resiko"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": "TRIK",
+  "steps": [
+   "Periksa per kata: apotek, praktik, risiko.",
+   "Satu kata salah, coret opsinya."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Bahasa Negara",
+  "tricks": [
+   "TWK_BAHASA"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 29,
+  "cat": "TWK",
+  "stem": "Bacalah. 'Membaca setiap hari menambah kosakata. Kebiasaan itu juga melatih pemusatan perhatian. Karena itu, kebiasaan membaca perlu dibangun sejak dini.' Ide pokok paragraf tersebut adalah ...",
+  "options": {
+   "A": "kosakata sulit dalam buku",
+   "B": "pentingnya membangun kebiasaan membaca sejak dini",
+   "C": "cara memilih buku anak",
+   "D": "sekolah wajib menambah jam pelajaran",
+   "E": "perhatian anak selalu lemah"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": "TRIK",
+  "steps": [
+   "Lihat kalimat 'Karena itu ...' di akhir.",
+   "Coret gagasan yang tidak ada di teks."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Bahasa Negara",
+  "tricks": [
+   "TWK_BACAAN"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 30,
+  "cat": "TWK",
+  "stem": "Kalimat yang menggunakan imbuhan secara tepat adalah ...",
+  "options": {
+   "A": "Pemerintah mengubah jadwal pelayanan.",
+   "B": "Tes Intelegensia Umum",
+   "C": "Pemerintah merobah jadwal pelayanan.",
+   "D": "Pemerintah berubah jadwal pelayanan.",
+   "E": "Jadwal pelayanan dirubah pemerintah."
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": "TRIK",
+  "steps": [
+   "Kata dasar 'ubah' menjadi 'mengubah'.",
+   "Coret merubah, merobah, dirubah, dan berubah (makna berbeda)."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Bahasa Negara",
+  "tricks": [
+   "TWK_BAHASA"
+  ],
+  "budget": 40
+ },
+ {
+  "id": 31,
+  "cat": "TIU",
+  "stem": "DOKTER : STETOSKOP = ... : ...",
+  "options": {
+   "A": "guru : sekolah",
+   "B": "kayu : tukang",
+   "C": "petani : cangkul",
+   "D": "cangkul : sawah",
+   "E": "pasien : obat"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Buat kalimat: dokter memakai stetoskop.",
+   "Langkah 2: Petani memakai cangkul. Coret 'cangkul : sawah' karena jenis hubungannya beda."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Analogi Kata",
+  "tricks": [
+   "TIU_ANALOGI"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 32,
+  "cat": "TIU",
+  "stem": "RODA : SEPEDA = ... : ...",
+  "options": {
+   "A": "sepatu : kaki",
+   "B": "jendela : rumah",
+   "C": "rumah : atap",
+   "D": "buku : pena",
+   "E": "bensin : mobil"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Kalimat: roda bagian dari sepeda.",
+   "Langkah 2: Jendela bagian dari rumah. 'Rumah : atap' terbalik."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Analogi Kata",
+  "tricks": [
+   "TIU_ANALOGI"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 33,
+  "cat": "TIU",
+  "stem": "HAUS : MINUM = ... : ...",
+  "options": {
+   "A": "lelah : istirahat",
+   "B": "hujan : basah",
+   "C": "obat : sakit",
+   "D": "makan : lapar",
+   "E": "tidur : malam"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Kalimat: orang haus perlu minum.",
+   "Langkah 2: Orang lelah perlu istirahat. 'Makan : lapar' terbalik."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Analogi Kata",
+  "tricks": [
+   "TIU_ANALOGI"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 34,
+  "cat": "TIU",
+  "stem": "BENIH : TANAMAN = ... : ...",
+  "options": {
+   "A": "ayam : kandang",
+   "B": "telur : ayam",
+   "C": "susu : sapi",
+   "D": "daun : pohon",
+   "E": "padi : petani"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Kalimat: benih tumbuh menjadi tanaman.",
+   "Langkah 2: Telur menetas dan tumbuh menjadi ayam."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Analogi Kata",
+  "tricks": [
+   "TIU_ANALOGI"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 35,
+  "cat": "TIU",
+  "stem": "Semua pegawai wajib hadir apel. Sebagian peserta rapat adalah pegawai. Kesimpulan yang tepat ...",
+  "options": {
+   "A": "Semua yang wajib hadir apel adalah peserta rapat.",
+   "B": "Tidak ada peserta rapat yang wajib hadir apel.",
+   "C": "Semua peserta rapat bukan pegawai.",
+   "D": "Sebagian peserta rapat wajib hadir apel.",
+   "E": "Semua peserta rapat wajib hadir apel."
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Ada 'sebagian', coret kesimpulan 'semua' dan 'tidak ada'.",
+   "Langkah 2: Sebagian peserta = pegawai, pegawai wajib apel."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Silogisme",
+  "tricks": [
+   "TIU_SILOGISME"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 36,
+  "cat": "TIU",
+  "stem": "Jika listrik padam, mesin berhenti. Mesin tidak berhenti. Kesimpulan ...",
+  "options": {
+   "A": "Listrik tidak padam.",
+   "B": "Listrik mungkin padam.",
+   "C": "Mesin akan berhenti.",
+   "D": "Listrik padam.",
+   "E": "Mesin rusak."
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: A = listrik padam, B = mesin berhenti.",
+   "Langkah 2: B tidak terjadi, maka bukan A."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Silogisme",
+  "tricks": [
+   "TIU_SILOGISME"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 37,
+  "cat": "TIU",
+  "stem": "Jika Ani rajin berlatih, nilainya naik. Jika nilainya naik, ia mendapat hadiah. Kesimpulan ...",
+  "options": {
+   "A": "Jika Ani tidak rajin berlatih, ia tidak mendapat hadiah.",
+   "B": "Jika Ani rajin berlatih, ia mendapat hadiah.",
+   "C": "Ani pasti rajin berlatih.",
+   "D": "Nilai Ani tidak naik.",
+   "E": "Jika Ani mendapat hadiah, ia rajin berlatih."
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Rantai: rajin → nilai naik → hadiah.",
+   "Langkah 2: Hubungkan ujungnya: rajin → hadiah. Jangan dibalik."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Silogisme",
+  "tricks": [
+   "TIU_SILOGISME"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 38,
+  "cat": "TIU",
+  "stem": "Semua ikan bernapas dengan insang. Tidak ada hewan bernapas dengan insang yang merupakan burung. Kesimpulan ...",
+  "options": {
+   "A": "Sebagian burung bernapas dengan insang.",
+   "B": "Sebagian ikan adalah burung.",
+   "C": "Semua yang bukan burung adalah ikan.",
+   "D": "Tidak ada ikan yang merupakan burung.",
+   "E": "Semua burung adalah ikan."
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Semua ikan berinsang; yang berinsang tidak ada yang burung.",
+   "Langkah 2: Maka tidak ada ikan yang burung."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Silogisme",
+  "tricks": [
+   "TIU_SILOGISME"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 39,
+  "cat": "TIU",
+  "stem": "Informasi: lima orang (P, Q, R, S, T) antre dari depan (1) ke belakang (5). R di urutan 3. P tepat di depan Q. S di urutan 5.\nOrang yang berada di urutan 4 adalah ...",
+  "options": {
+   "A": "P",
+   "B": "S",
+   "C": "T",
+   "D": "Q",
+   "E": "R"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Syarat pengunci: R di 3, S di 5.",
+   "Langkah 2: P dan Q harus berdempetan: hanya muat di 1–2.",
+   "Langkah 3: Sisa kursi 4 untuk T. Susunan: P Q R T S."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Penalaran Analitis",
+  "tricks": [
+   "TIU_ANALITIS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 40,
+  "cat": "TIU",
+  "stem": "Informasi: lima orang (P, Q, R, S, T) antre dari depan (1) ke belakang (5). R di urutan 3. P tepat di depan Q. S di urutan 5.\nPernyataan yang benar adalah ...",
+  "options": {
+   "A": "P tepat di depan R",
+   "B": "S tepat di belakang R",
+   "C": "T tepat di depan R",
+   "D": "Q tepat di depan R",
+   "E": "Q berada di urutan 1"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Pakai susunan P Q R T S.",
+   "Langkah 2: Periksa tiap opsi; hanya 'Q tepat di depan R' yang benar."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Penalaran Analitis",
+  "tricks": [
+   "TIU_ANALITIS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 41,
+  "cat": "TIU",
+  "stem": "Rapat A, B, C, D dijadwalkan Senin sampai Kamis, satu per hari. B pada hari Selasa. C tepat sehari setelah B. A tidak pada hari Senin. Rapat pada hari Senin adalah ...",
+  "options": {
+   "A": "A",
+   "B": "tidak dapat ditentukan",
+   "C": "C",
+   "D": "B",
+   "E": "D"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Pengunci: B Selasa, maka C Rabu.",
+   "Langkah 2: Sisa Senin dan Kamis; A bukan Senin, jadi Senin = D."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Penalaran Analitis",
+  "tricks": [
+   "TIU_ANALITIS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 42,
+  "cat": "TIU",
+  "stem": "Empat kursi berjajar nomor 1–4. Dedi di kursi 1. Eka tidak bersebelahan dengan Dedi. Fina tepat di sebelah kanan Eka. Gita menempati kursi nomor ...",
+  "options": {
+   "A": "3",
+   "B": "2",
+   "C": "4",
+   "D": "1",
+   "E": "tidak dapat ditentukan"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Dedi di 1; Eka bukan di 2.",
+   "Langkah 2: Fina di kanan Eka, jadi Eka 3 dan Fina 4.",
+   "Langkah 3: Sisa kursi 2 untuk Gita."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Penalaran Analitis",
+  "tricks": [
+   "TIU_ANALITIS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 43,
+  "cat": "TIU",
+  "stem": "Hasil 25% dari 360 ditambah 1/5 dari 150 adalah ...",
+  "options": {
+   "A": "120",
+   "B": "130",
+   "C": "110",
+   "D": "150",
+   "E": "90"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: 25% × 360 = 90.",
+   "Langkah 2: 1/5 × 150 = 30.",
+   "Langkah 3: 90 + 30 = 120."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Berhitung",
+  "tricks": [
+   "TIU_RUMUS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 44,
+  "cat": "TIU",
+  "stem": "Hasil 0,75 × 48 − 12,5% × 64 adalah ...",
+  "options": {
+   "A": "30",
+   "B": "24",
+   "C": "28",
+   "D": "44",
+   "E": "32"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: 0,75 × 48 = 36.",
+   "Langkah 2: 12,5% = 1/8, jadi 64 ÷ 8 = 8.",
+   "Langkah 3: 36 − 8 = 28."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Berhitung",
+  "tricks": [
+   "TIU_RUMUS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 45,
+  "cat": "TIU",
+  "stem": "Hasil 2/3 : 4/9 + 0,5 adalah ...",
+  "options": {
+   "A": "1",
+   "B": "1,5",
+   "C": "2",
+   "D": "2,5",
+   "E": "3"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Bagi pecahan = kali kebalikannya: 2/3 × 9/4 = 1,5.",
+   "Langkah 2: 1,5 + 0,5 = 2."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Berhitung",
+  "tricks": [
+   "TIU_RUMUS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 46,
+  "cat": "TIU",
+  "stem": "3, 7, 12, 18, 25, ...",
+  "options": {
+   "A": "32",
+   "B": "35",
+   "C": "31",
+   "D": "34",
+   "E": "33"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Selisih: 4, 5, 6, 7.",
+   "Langkah 2: Selisih berikutnya 8: 25 + 8 = 33."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Deret Angka",
+  "tricks": [
+   "TIU_DERET"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 47,
+  "cat": "TIU",
+  "stem": "2, 10, 4, 20, 6, 30, ..., ...",
+  "options": {
+   "A": "40, 8",
+   "B": "10, 40",
+   "C": "8, 36",
+   "D": "8, 40",
+   "E": "7, 35"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Urutan ganjil: 2, 4, 6, lalu 8.",
+   "Langkah 2: Urutan genap: 10, 20, 30, lalu 40."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Deret Angka",
+  "tricks": [
+   "TIU_DERET"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 48,
+  "cat": "TIU",
+  "stem": "2, 6, 18, 54, ...",
+  "options": {
+   "A": "162",
+   "B": "216",
+   "C": "156",
+   "D": "144",
+   "E": "108"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Selisih tidak tetap; cek perkalian: × 3.",
+   "Langkah 2: 54 × 3 = 162."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Deret Angka",
+  "tricks": [
+   "TIU_DERET"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 49,
+  "cat": "TIU",
+  "stem": "X = 40% dari 90. Y = 90% dari 40. Hubungan yang benar ...",
+  "options": {
+   "A": "X > Y",
+   "B": "X < Y",
+   "C": "tidak dapat ditentukan",
+   "D": "X = 2Y",
+   "E": "X = Y"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: X = 0,4 × 90 = 36.",
+   "Langkah 2: Y = 0,9 × 40 = 36. Jadi sama."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Perbandingan Kuantitatif",
+  "tricks": [
+   "TIU_KUANTITATIF"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 50,
+  "cat": "TIU",
+  "stem": "Diketahui x bilangan real. X = x² dan Y = x. Hubungan yang benar ...",
+  "options": {
+   "A": "tidak dapat ditentukan",
+   "B": "X < Y",
+   "C": "X > Y",
+   "D": "X = 2Y",
+   "E": "X = Y"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: x = 2: X = 4 > Y = 2.",
+   "Langkah 2: x = 0,5: X = 0,25 < Y = 0,5.",
+   "Langkah 3: Hasil berubah, jadi tidak dapat ditentukan."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Perbandingan Kuantitatif",
+  "tricks": [
+   "TIU_KUANTITATIF"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 51,
+  "cat": "TIU",
+  "stem": "X = 3/4 dan Y = 0,7. Hubungan yang benar ...",
+  "options": {
+   "A": "X < Y",
+   "B": "X = Y",
+   "C": "X > Y",
+   "D": "tidak dapat ditentukan",
+   "E": "X + Y = 1"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Samakan bentuk: 3/4 = 0,75.",
+   "Langkah 2: 0,75 > 0,7."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Perbandingan Kuantitatif",
+  "tricks": [
+   "TIU_KUANTITATIF"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 52,
+  "cat": "TIU",
+  "stem": "Harga tas Rp200.000 didiskon 20%, lalu didiskon lagi 10%. Harga akhirnya ...",
+  "options": {
+   "A": "Rp150.000",
+   "B": "Rp180.000",
+   "C": "Rp140.000",
+   "D": "Rp144.000",
+   "E": "Rp160.000"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Arah: harga harus turun.",
+   "Langkah 2: 200.000 × 0,8 = 160.000.",
+   "Langkah 3: 160.000 × 0,9 = 144.000. Jebakan: diskon bukan 30%."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Soal Cerita",
+  "tricks": [
+   "TIU_CERITA",
+   "TIU_RUMUS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 53,
+  "cat": "TIU",
+  "stem": "Pekerjaan selesai oleh 8 orang dalam 15 hari. Jika dikerjakan 12 orang dengan kecepatan sama, waktunya ...",
+  "options": {
+   "A": "8 hari",
+   "B": "12 hari",
+   "C": "22,5 hari",
+   "D": "18 hari",
+   "E": "10 hari"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Berbalik nilai: orang bertambah, hari berkurang.",
+   "Langkah 2: 8 × 15 = 120; 120 ÷ 12 = 10 hari."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Soal Cerita",
+  "tricks": [
+   "TIU_CERITA",
+   "TIU_RUMUS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 54,
+  "cat": "TIU",
+  "stem": "Kota A–B berjarak 180 km. Dua mobil berangkat bersamaan dari kedua kota, saling mendekat dengan kecepatan 50 dan 40 km/jam. Mereka bertemu setelah ...",
+  "options": {
+   "A": "1,5 jam",
+   "B": "2 jam",
+   "C": "2,5 jam",
+   "D": "3,6 jam",
+   "E": "18 jam"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Berpapasan: jumlahkan kecepatan, 50 + 40 = 90.",
+   "Langkah 2: 180 ÷ 90 = 2 jam."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Soal Cerita",
+  "tricks": [
+   "TIU_CERITA",
+   "TIU_RUMUS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 55,
+  "cat": "TIU",
+  "stem": "Rata-rata nilai 20 siswa 75 dan 30 siswa lain 85. Rata-rata gabungan ...",
+  "options": {
+   "A": "83",
+   "B": "82",
+   "C": "80",
+   "D": "79",
+   "E": "81"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Total nilai: 20 × 75 = 1.500; 30 × 85 = 2.550.",
+   "Langkah 2: 4.050 ÷ 50 = 81. Arah: lebih dekat ke 85."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Soal Cerita",
+  "tricks": [
+   "TIU_CERITA",
+   "TIU_RUMUS"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 56,
+  "cat": "TIU",
+  "stem": "Analogi gambar: pilih pengganti tanda tanya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q56.png",
+  "answer": "B",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Unsur yang berubah: warna (putih → hitam). Bentuk tetap.",
+   "Langkah 2: Segi empat putih menjadi segi empat hitam."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Analogi Gambar",
+  "tricks": [
+   "TIU_FIGURAL"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 57,
+  "cat": "TIU",
+  "stem": "Analogi gambar: pilih pengganti tanda tanya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q57.png",
+  "answer": "E",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Unsur: arah. Atas → kanan = putar 90° searah jarum jam.",
+   "Langkah 2: Panah bawah diputar menjadi kiri."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Analogi Gambar",
+  "tricks": [
+   "TIU_FIGURAL"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 58,
+  "cat": "TIU",
+  "stem": "Analogi gambar: pilih pengganti tanda tanya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q58.png",
+  "answer": "C",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Unsur: jumlah titik. 1 → 3 = tambah 2.",
+   "Langkah 2: 4 + 2 = 6 titik."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Analogi Gambar",
+  "tricks": [
+   "TIU_FIGURAL"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 59,
+  "cat": "TIU",
+  "stem": "Pilih satu gambar yang TIDAK sejenis dengan empat lainnya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q59.png",
+  "answer": "A",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Cek warna: empat putih, satu hitam. Pilih yang hitam."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Ketidaksamaan Gambar",
+  "tricks": [
+   "TIU_FIGURAL_BEDA"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 60,
+  "cat": "TIU",
+  "stem": "Pilih satu gambar yang TIDAK sejenis dengan empat lainnya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q60.png",
+  "answer": "B",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Hitung titik: cari satu-satunya yang ganjil."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 5,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Ketidaksamaan Gambar",
+  "tricks": [
+   "TIU_FIGURAL_BEDA"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 61,
+  "cat": "TIU",
+  "stem": "Pilih satu gambar yang TIDAK sejenis dengan empat lainnya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q61.png",
+  "answer": "A",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Cek arah: empat tegak atau mendatar, satu miring."
+  ],
+  "scores": {
+   "A": 5,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Ketidaksamaan Gambar",
+  "tricks": [
+   "TIU_FIGURAL_BEDA"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 62,
+  "cat": "TIU",
+  "stem": "Serial: pilih gambar berikutnya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q62.png",
+  "answer": "E",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Jumlah sisi: 3, 4, 5, 6.",
+   "Langkah 2: Berikutnya 7 sisi."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 5
+  },
+  "sub": "Serial Gambar",
+  "tricks": [
+   "TIU_FIGURAL"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 63,
+  "cat": "TIU",
+  "stem": "Serial: pilih gambar berikutnya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q63.png",
+  "answer": "C",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Arah berputar 45° tiap langkah.",
+   "Langkah 2: Setelah serong kanan bawah (135°) adalah bawah (180°)."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "D": 0,
+   "E": 0
+  },
+  "sub": "Serial Gambar",
+  "tricks": [
+   "TIU_FIGURAL"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 64,
+  "cat": "TIU",
+  "stem": "Serial: pilih gambar berikutnya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q64.png",
+  "answer": "D",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Ikuti posisi hitam: kiri atas, kanan atas, kanan bawah, kiri bawah.",
+   "Langkah 2: Kembali ke kiri atas."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Serial Gambar",
+  "tricks": [
+   "TIU_FIGURAL"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 65,
+  "cat": "TIU",
+  "stem": "Serial: pilih gambar berikutnya.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": ""
+  },
+  "image": "assets/q65.png",
+  "answer": "D",
+  "andalan": null,
+  "steps": [
+   "Langkah 1: Jumlah titik: 1, 3, 5, 7.",
+   "Langkah 2: Berikutnya 9 titik."
+  ],
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5,
+   "E": 0
+  },
+  "sub": "Serial Gambar",
+  "tricks": [
+   "TIU_FIGURAL"
+  ],
+  "budget": 77
+ },
+ {
+  "id": 66,
+  "cat": "TKP",
+  "stem": "Rekan menjalankan ibadah pada jam yang berbenturan dengan rapat tim. Sikap Anda ...",
+  "options": {
+   "A": "Memberinya waktu lalu menyampaikan hasil bagian yang terlewat",
+   "B": "Memintanya menunda tanpa diskusi",
+   "C": "Menyindir bahwa ia menghambat tim",
+   "D": "Meminta ia mengatur sendiri",
+   "E": "Mengajak tim menyepakati jadwal yang menghormati ibadah dan tetap memenuhi target"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "kata_kunci": "Sosial Budaya → terlibat, menghormati, merangkul.",
+  "coret": "C (skor 1) dan B (skor 2): Menyindir bahwa ia menghambat tim; Memintanya menunda tanpa diskusi.",
+  "bandingkan": "E lawan A. Ibadah dihormati dan target tim tetap tercapai.",
+  "scores": {
+   "A": 4,
+   "B": 2,
+   "C": 1,
+   "D": 3,
+   "E": 5
+  },
+  "steps": [],
+  "sub": "Sosial Budaya",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_SOSBUD"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 67,
+  "cat": "TKP",
+  "stem": "Warga menolak tetangga baru karena perbedaan keyakinan. Sikap Anda ...",
+  "options": {
+   "A": "Menasihati warga agar tidak berlaku diskriminatif",
+   "B": "Tidak mau ikut campur",
+   "C": "Mengajak dialog bersama tokoh dan aparat setempat serta menegaskan hak setiap warga",
+   "D": "Mendukung penolakan",
+   "E": "Melapor kepada ketua RT lalu menunggu"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Anti Radikalisme → tidak ikut, meluruskan, jalur resmi.",
+  "coret": "D (skor 1) dan B (skor 2): Mendukung penolakan; Tidak mau ikut campur.",
+  "bandingkan": "C lawan A. Dialog bersama pihak berwenang dan hak warga ditegaskan.",
+  "scores": {
+   "A": 4,
+   "B": 2,
+   "C": 5,
+   "D": 1,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Anti Radikalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_RADIKAL"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 68,
+  "cat": "TKP",
+  "stem": "Tetangga kantor mengeluh kegiatan kantor mengganggu acara adat mereka. Sikap Anda ...",
+  "options": {
+   "A": "Mengatakan kantor berhak berkegiatan",
+   "B": "Mengejek acara adat tersebut",
+   "C": "Mencatat keluhan",
+   "D": "Mendengar keluhan, berdialog dengan perwakilan, dan menyepakati penyesuaian bersama pihak berwenang",
+   "E": "Menyampaikan keluhan kepada pimpinan disertai usulan"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Sosial Budaya → terlibat, menghormati, merangkul.",
+  "coret": "B (skor 1) dan A (skor 2): Mengejek acara adat tersebut; Mengatakan kantor berhak berkegiatan.",
+  "bandingkan": "D lawan E. Ada dialog dan kesepakatan lewat pihak berwenang.",
+  "scores": {
+   "A": 2,
+   "B": 1,
+   "C": 3,
+   "D": 5,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Sosial Budaya",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_SOSBUD"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 69,
+  "cat": "TKP",
+  "stem": "Rekan membagikan ajakan membenci kelompok lain di grup kantor. Sikap Anda ...",
+  "options": {
+   "A": "Membiarkan agar tidak ribut",
+   "B": "Melapor kepada pengelola grup atau pimpinan",
+   "C": "Meluruskan dengan tenang, memintanya berhenti, menyimpan bukti, dan melapor lewat jalur resmi",
+   "D": "Ikut meneruskan",
+   "E": "Keluar dari grup"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Anti Radikalisme → tidak ikut, meluruskan, jalur resmi.",
+  "coret": "D (skor 1) dan A (skor 2): Ikut meneruskan; Membiarkan agar tidak ribut.",
+  "bandingkan": "C lawan B. Meluruskan, menyimpan bukti, dan lewat jalur resmi.",
+  "scores": {
+   "A": 2,
+   "B": 4,
+   "C": 5,
+   "D": 1,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Anti Radikalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_RADIKAL"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 70,
+  "cat": "TKP",
+  "stem": "Pemohon memberi amplop sebagai tanda terima kasih. Sikap Anda ...",
+  "options": {
+   "A": "Menerima untuk diri sendiri",
+   "B": "Menolak dengan sopan",
+   "C": "Menolak dengan sopan, menjelaskan aturan, dan mencatat atau melaporkannya sesuai ketentuan",
+   "D": "Menerima untuk kas bersama",
+   "E": "Meminta ia menyerahkannya kepada rekan"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Pelayanan Publik → tuntas, sah, tanpa pilih kasih.",
+  "coret": "A (skor 1) dan D (skor 2): Menerima untuk diri sendiri; Menerima untuk kas bersama.",
+  "bandingkan": "C lawan B. Selain menolak, menjelaskan aturan dan mencatat atau melapor.",
+  "scores": {
+   "A": 1,
+   "B": 4,
+   "C": 5,
+   "D": 2,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Pelayanan Publik",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PUBLIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 71,
+  "cat": "TKP",
+  "stem": "Laptop kantor berisi data penting akan Anda tinggalkan sebentar di ruang umum. Sikap Anda ...",
+  "options": {
+   "A": "Menempelkan kata sandi agar rekan bisa memakai",
+   "B": "Membiarkan karena hanya sebentar",
+   "C": "Mengunci layar, membawa atau mengamankan perangkat, dan memastikan data tercadang sesuai aturan",
+   "D": "Mengunci layar dan menitipkan kepada rekan tepercaya",
+   "E": "Menutup layarnya saja"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Teknologi Informasi dan Komunikasi → selesai, aman, sah, dicek.",
+  "coret": "A (skor 1) dan B (skor 2): Menempelkan kata sandi agar rekan bisa memakai; Membiarkan karena hanya sebentar.",
+  "bandingkan": "C lawan D. Perangkat diamankan dan data tercadang.",
+  "scores": {
+   "A": 1,
+   "B": 2,
+   "C": 5,
+   "D": 4,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "TIK",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_TIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 72,
+  "cat": "TKP",
+  "stem": "Rekan melontarkan lelucon yang merendahkan suku tertentu. Sikap Anda ...",
+  "options": {
+   "A": "Mengalihkan pembicaraan",
+   "B": "Menegur secara baik, menjelaskan dampaknya, dan memastikan rekan yang tersinggung merasa dihargai",
+   "C": "Ikut tertawa dan menambahkan",
+   "D": "Diam saja",
+   "E": "Mengingatkannya secara pribadi"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Sosial Budaya → terlibat, menghormati, merangkul.",
+  "coret": "C (skor 1) dan D (skor 2): Ikut tertawa dan menambahkan; Diam saja.",
+  "bandingkan": "B lawan E. Pelaku ditegur dan korban dirangkul.",
+  "scores": {
+   "A": 3,
+   "B": 5,
+   "C": 1,
+   "D": 2,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Sosial Budaya",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_SOSBUD"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 73,
+  "cat": "TKP",
+  "stem": "Dua anggota tim berselisih soal pembagian tugas yang Anda pimpin. Sikap Anda ...",
+  "options": {
+   "A": "Meminta atasan menentukan",
+   "B": "Membagi ulang tugas setelah bertanya kepada masing-masing",
+   "C": "Membela anggota yang lebih dekat dengan Anda",
+   "D": "Membiarkan mereka menyelesaikan tanpa dipantau",
+   "E": "Mempertemukan keduanya, mendengar alasan, dan menyepakati pembagian yang jelas"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "kata_kunci": "Jejaring Kerja → langsung, dua arah, sepakat.",
+  "coret": "C (skor 1) dan D (skor 2): Membela anggota yang lebih dekat dengan Anda; Membiarkan mereka menyelesaikan tanpa dipantau.",
+  "bandingkan": "E lawan B. Kedua pihak dipertemukan dan sepakat.",
+  "scores": {
+   "A": 3,
+   "B": 4,
+   "C": 1,
+   "D": 2,
+   "E": 5
+  },
+  "steps": [],
+  "sub": "Jejaring Kerja",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_JEJARING"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 74,
+  "cat": "TKP",
+  "stem": "Dua pemohon datang bersamaan, salah satunya penyandang disabilitas yang membutuhkan akses khusus. Sikap Anda ...",
+  "options": {
+   "A": "Melayani siapa saja yang lebih mendesak menurut dugaan sendiri",
+   "B": "Meminta pemohon disabilitas menunggu bantuan keluarga",
+   "C": "Menyediakan akses yang dibutuhkan, meminta rekan membantu, dan memastikan keduanya terlayani sesuai ketentuan prioritas",
+   "D": "Mengabaikan kebutuhan akses khusus",
+   "E": "Mendahulukan pemohon disabilitas sesuai ketentuan dan memberi tahu pemohon lain"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Pelayanan Publik → tuntas, sah, tanpa pilih kasih.",
+  "coret": "D (skor 1) dan A (skor 2): Mengabaikan kebutuhan akses khusus; Melayani siapa saja yang lebih mendesak menurut dugaan sendiri.",
+  "bandingkan": "C lawan E. Kedua pemohon terlayani, akses khusus tersedia.",
+  "scores": {
+   "A": 2,
+   "B": 3,
+   "C": 5,
+   "D": 1,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Pelayanan Publik",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PUBLIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 75,
+  "cat": "TKP",
+  "stem": "Dalam diskusi, seseorang menyatakan kekerasan sah untuk mengganti dasar negara. Sikap Anda ...",
+  "options": {
+   "A": "Menanggapi dengan argumen yang tenang, menegaskan jalur konstitusional, dan melapor bila ada rencana tindakan",
+   "B": "Mendukung bila ia teman dekat",
+   "C": "Menyatakan tidak setuju dengan sopan",
+   "D": "Mengangguk agar suasana aman",
+   "E": "Mengakhiri percakapan"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "kata_kunci": "Anti Radikalisme → tidak ikut, meluruskan, jalur resmi.",
+  "coret": "B (skor 1) dan D (skor 2): Mendukung bila ia teman dekat; Mengangguk agar suasana aman.",
+  "bandingkan": "A lawan C. Argumen tenang, jalur konstitusional, dan lapor bila ada rencana.",
+  "scores": {
+   "A": 5,
+   "B": 1,
+   "C": 4,
+   "D": 2,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Anti Radikalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_RADIKAL"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 76,
+  "cat": "TKP",
+  "stem": "Anda menerima surel mencurigakan yang meminta kata sandi. Sikap Anda ...",
+  "options": {
+   "A": "Meneruskannya kepada rekan untuk dicoba",
+   "B": "Tidak membuka tautan, melapor ke pengelola TI, dan mengingatkan tim lewat saluran resmi",
+   "C": "Menghapusnya dan tidak membalas",
+   "D": "Memasukkan kata sandi untuk memastikan",
+   "E": "Mengabaikannya"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Teknologi Informasi dan Komunikasi → selesai, aman, sah, dicek.",
+  "coret": "D (skor 1) dan A (skor 2): Memasukkan kata sandi untuk memastikan; Meneruskannya kepada rekan untuk dicoba.",
+  "bandingkan": "B lawan C. Aman, dilaporkan, dan tim diperingatkan.",
+  "scores": {
+   "A": 2,
+   "B": 5,
+   "C": 4,
+   "D": 1,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "TIK",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_TIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 77,
+  "cat": "TKP",
+  "stem": "Urusan pribadi muncul saat tenggat pekerjaan mendekat. Sikap Anda ...",
+  "options": {
+   "A": "Menunda pekerjaan tanpa kabar",
+   "B": "Meminta rekan menggantikan",
+   "C": "Pergi diam-diam dan mengaku sedang bekerja",
+   "D": "Mengatur waktu, memberi tahu tim bila berdampak, dan memastikan tugas selesai dengan serah terima yang jelas",
+   "E": "Menyelesaikan bagian terpenting sebelum mengurusnya"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Profesionalisme → selesai, jujur, pihak terkait dikabari.",
+  "coret": "C (skor 1) dan A (skor 2): Pergi diam-diam dan mengaku sedang bekerja; Menunda pekerjaan tanpa kabar.",
+  "bandingkan": "D lawan E. Tugas tetap selesai dan dampak dikomunikasikan.",
+  "scores": {
+   "A": 2,
+   "B": 3,
+   "C": 1,
+   "D": 5,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Profesionalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PROF"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 78,
+  "cat": "TKP",
+  "stem": "Rapat daring Anda terganggu koneksi saat Anda menjadi pemapar. Sikap Anda ...",
+  "options": {
+   "A": "Meminta rapat ditunda",
+   "B": "Keluar tanpa kabar",
+   "C": "Menyalahkan tim TI di hadapan peserta",
+   "D": "Memberi tahu peserta dan mencoba masuk kembali",
+   "E": "Beralih ke koneksi cadangan, memberi tahu peserta, dan menyerahkan bahan kepada rekan bila perlu"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "kata_kunci": "Teknologi Informasi dan Komunikasi → selesai, aman, sah, dicek.",
+  "coret": "C (skor 1) dan B (skor 2): Menyalahkan tim TI di hadapan peserta; Keluar tanpa kabar.",
+  "bandingkan": "E lawan D. Rapat tetap berjalan dengan rencana cadangan.",
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 4,
+   "E": 5
+  },
+  "steps": [],
+  "sub": "TIK",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_TIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 79,
+  "cat": "TKP",
+  "stem": "Warga menanyakan layanan yang bukan wewenang unit Anda. Sikap Anda ...",
+  "options": {
+   "A": "Menyebutkan unit yang tepat",
+   "B": "Memastikan unit yang tepat, menjelaskan alur dan syaratnya, serta membantu menghubungkan",
+   "C": "Menjawab tidak tahu",
+   "D": "Memberi jawaban kira-kira agar ia puas",
+   "E": "Memintanya bertanya di meja informasi"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Pelayanan Publik → tuntas, sah, tanpa pilih kasih.",
+  "coret": "D (skor 1) dan C (skor 2): Memberi jawaban kira-kira agar ia puas; Menjawab tidak tahu.",
+  "bandingkan": "B lawan A. Menghubungkan sampai warga tahu alur dan syarat.",
+  "scores": {
+   "A": 4,
+   "B": 5,
+   "C": 2,
+   "D": 1,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Pelayanan Publik",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PUBLIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 80,
+  "cat": "TKP",
+  "stem": "Anda diberi tugas yang belum pernah dikerjakan. Sikap Anda ...",
+  "options": {
+   "A": "Meminta dikerjakan bersama sejak awal sampai akhir",
+   "B": "Meminta diberikan kepada orang lain",
+   "C": "Menerima, mempelajari acuannya, berkonsultasi pada hal kunci, dan menyusun rencana kerja",
+   "D": "Mengaku mampu lalu mengerjakan asal-asalan",
+   "E": "Menerima dan meminta contoh"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Profesionalisme → selesai, jujur, pihak terkait dikabari.",
+  "coret": "D (skor 1) dan B (skor 2): Mengaku mampu lalu mengerjakan asal-asalan; Meminta diberikan kepada orang lain.",
+  "bandingkan": "C lawan E. Belajar, konsultasi, dan punya rencana.",
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 5,
+   "D": 1,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Profesionalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PROF"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 81,
+  "cat": "TKP",
+  "stem": "Sistem antrean mati saat ruang tunggu penuh. Sikap Anda ...",
+  "options": {
+   "A": "Membuat antrean manual yang tertib, memberi tahu warga, dan melapor ke petugas teknis",
+   "B": "Meminta semua warga pulang",
+   "C": "Melapor kepada atasan lalu menunggu instruksi",
+   "D": "Memberi tahu warga dan menunggu petugas teknis",
+   "E": "Diam sampai sistem pulih sendiri"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "kata_kunci": "Pelayanan Publik → tuntas, sah, tanpa pilih kasih.",
+  "coret": "E (skor 1) dan B (skor 2): Diam sampai sistem pulih sendiri; Meminta semua warga pulang.",
+  "bandingkan": "A lawan D. Antrean tetap berjalan sambil teknisi dihubungi.",
+  "scores": {
+   "A": 5,
+   "B": 2,
+   "C": 3,
+   "D": 4,
+   "E": 1
+  },
+  "steps": [],
+  "sub": "Pelayanan Publik",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PUBLIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 82,
+  "cat": "TKP",
+  "stem": "Anda diajak mengikuti pertemuan tertutup yang membenarkan kekerasan. Sikap Anda ...",
+  "options": {
+   "A": "Datang sekali untuk melihat",
+   "B": "Bergabung dan mengajak orang lain",
+   "C": "Menolak dan menjauhi kegiatan itu",
+   "D": "Menolak tegas, mengingatkan pengajak, dan melapor kepada pihak berwenang",
+   "E": "Menunda memberi jawaban"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Anti Radikalisme → tidak ikut, meluruskan, jalur resmi.",
+  "coret": "B (skor 1) dan A (skor 2): Bergabung dan mengajak orang lain; Datang sekali untuk melihat.",
+  "bandingkan": "D lawan C. Menolak, mengingatkan, dan melapor.",
+  "scores": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Anti Radikalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_RADIKAL"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 83,
+  "cat": "TKP",
+  "stem": "Rekan meminta meminjam akun Anda agar pekerjaannya cepat. Sikap Anda ...",
+  "options": {
+   "A": "Menolak dan menyarankan menghubungi pengelola TI",
+   "B": "Memintanya menunggu atasan",
+   "C": "Menolak, membantunya mengurus akses resmi, dan mencari cara sah agar pekerjaan tetap jalan",
+   "D": "Mengirim kata sandi lewat pesan",
+   "E": "Mengetikkan kata sandi lalu membiarkannya memakai"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Teknologi Informasi dan Komunikasi → selesai, aman, sah, dicek.",
+  "coret": "D (skor 1) dan E (skor 2): Mengirim kata sandi lewat pesan; Mengetikkan kata sandi lalu membiarkannya memakai.",
+  "bandingkan": "C lawan A. Akun aman dan pekerjaan rekan tetap terbantu.",
+  "scores": {
+   "A": 4,
+   "B": 3,
+   "C": 5,
+   "D": 1,
+   "E": 2
+  },
+  "steps": [],
+  "sub": "TIK",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_TIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 84,
+  "cat": "TKP",
+  "stem": "Kantor beralih ke aplikasi kerja baru yang belum Anda kuasai. Sikap Anda ...",
+  "options": {
+   "A": "Menolak dan mengajak rekan menolak",
+   "B": "Mempelajarinya, berlatih, bertanya bila perlu, dan membagikan catatan kepada tim",
+   "C": "Memakai cara lama selama masih bisa",
+   "D": "Meminta rekan mengerjakan bagian digital Anda",
+   "E": "Mengikuti pelatihan yang disediakan"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Teknologi Informasi dan Komunikasi → selesai, aman, sah, dicek.",
+  "coret": "A (skor 1) dan C (skor 2): Menolak dan mengajak rekan menolak; Memakai cara lama selama masih bisa.",
+  "bandingkan": "B lawan E. Belajar mandiri dan membagikan catatan ke tim.",
+  "scores": {
+   "A": 1,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "TIK",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_TIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 85,
+  "cat": "TKP",
+  "stem": "Anda mendapat informasi yang berguna bagi unit lain. Sikap Anda ...",
+  "options": {
+   "A": "Membagikannya jika diminta",
+   "B": "Menyimpannya untuk keunggulan tim sendiri",
+   "C": "Memastikan boleh dibagikan, meneruskan ke penanggung jawab, dan menjelaskan manfaatnya",
+   "D": "Mengubahnya agar unit lain bergantung pada Anda",
+   "E": "Meneruskan ke rekan yang dikenal di unit itu"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Jejaring Kerja → langsung, dua arah, sepakat.",
+  "coret": "D (skor 1) dan B (skor 2): Mengubahnya agar unit lain bergantung pada Anda; Menyimpannya untuk keunggulan tim sendiri.",
+  "bandingkan": "C lawan E. Cek izin, sampaikan ke penanggung jawab, jelaskan manfaat.",
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 5,
+   "D": 1,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Jejaring Kerja",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_JEJARING"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 86,
+  "cat": "TKP",
+  "stem": "Anda melihat poster ajakan intoleran di lingkungan kerja. Sikap Anda ...",
+  "options": {
+   "A": "Mendokumentasikan, melapor ke petugas berwenang untuk diturunkan, dan mengajak rekan menjaga kerukunan",
+   "B": "Melapor kepada petugas keamanan",
+   "C": "Menunggu orang lain melapor",
+   "D": "Merobeknya sambil memaki orang yang dicurigai",
+   "E": "Memotret dan menyebarkannya sebagai ajakan"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "kata_kunci": "Anti Radikalisme → tidak ikut, meluruskan, jalur resmi.",
+  "coret": "E (skor 1) dan D (skor 2): Memotret dan menyebarkannya sebagai ajakan; Merobeknya sambil memaki orang yang dicurigai.",
+  "bandingkan": "A lawan B. Bukti, laporan, dan ajakan menjaga kerukunan.",
+  "scores": {
+   "A": 5,
+   "B": 4,
+   "C": 3,
+   "D": 2,
+   "E": 1
+  },
+  "steps": [],
+  "sub": "Anti Radikalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_RADIKAL"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 87,
+  "cat": "TKP",
+  "stem": "Usul Anda ditolak dalam rapat tim. Sikap Anda ...",
+  "options": {
+   "A": "Menerima keputusan dan menjalankan bagian Anda",
+   "B": "Enggan terlibat lagi",
+   "C": "Mengajak rekan menggagalkan keputusan",
+   "D": "Menerima keputusan, memahami alasannya, dan mendukung pelaksanaan sambil memberi masukan konstruktif",
+   "E": "Menjalankan seperlunya"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Jejaring Kerja → langsung, dua arah, sepakat.",
+  "coret": "C (skor 1) dan B (skor 2): Mengajak rekan menggagalkan keputusan; Enggan terlibat lagi.",
+  "bandingkan": "D lawan A. Aktif mendukung dan memberi masukan.",
+  "scores": {
+   "A": 4,
+   "B": 2,
+   "C": 1,
+   "D": 5,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Jejaring Kerja",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_JEJARING"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 88,
+  "cat": "TKP",
+  "stem": "Anda menemukan kesalahan pada pekerjaan yang sudah Anda serahkan. Sikap Anda ...",
+  "options": {
+   "A": "Menunggu sampai ada keluhan",
+   "B": "Memperbaiki dan mengirim ulang",
+   "C": "Memperbaiki jika ditanya",
+   "D": "Segera mengakui, memperbaiki, memberi tahu pihak terkait, dan mencegah terulang",
+   "E": "Menyalahkan rekan"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Profesionalisme → selesai, jujur, pihak terkait dikabari.",
+  "coret": "E (skor 1) dan A (skor 2): Menyalahkan rekan; Menunggu sampai ada keluhan.",
+  "bandingkan": "D lawan B. Jujur, memberi tahu pihak terkait, dan mencegah terulang.",
+  "scores": {
+   "A": 2,
+   "B": 4,
+   "C": 3,
+   "D": 5,
+   "E": 1
+  },
+  "steps": [],
+  "sub": "Profesionalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PROF"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 89,
+  "cat": "TKP",
+  "stem": "Anda diminta mempercepat rekap data yang selama ini manual. Sikap Anda ...",
+  "options": {
+   "A": "Menyalin angka lama tanpa cek",
+   "B": "Mengunggah data rahasia ke situs gratis yang tidak jelas",
+   "C": "Tetap manual dengan lembur",
+   "D": "Memakai lembar kerja dengan rumus",
+   "E": "Memakai aplikasi yang diizinkan, mengotomatiskan rekap, dan memeriksa hasilnya"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "kata_kunci": "Teknologi Informasi dan Komunikasi → selesai, aman, sah, dicek.",
+  "coret": "B (skor 1) dan A (skor 2): Mengunggah data rahasia ke situs gratis yang tidak jelas; Menyalin angka lama tanpa cek.",
+  "bandingkan": "E lawan D. Otomatis, aplikasi sah, dan hasil dicek.",
+  "scores": {
+   "A": 2,
+   "B": 1,
+   "C": 3,
+   "D": 4,
+   "E": 5
+  },
+  "steps": [],
+  "sub": "TIK",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_TIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 90,
+  "cat": "TKP",
+  "stem": "Atasan tidak hadir, sementara ada urusan rutin dalam wewenang Anda. Sikap Anda ...",
+  "options": {
+   "A": "Menyelesaikannya sesuai prosedur dan melaporkan hasilnya",
+   "B": "Menyerahkannya kepada rekan tanpa penjelasan",
+   "C": "Mengambil keputusan di luar aturan agar cepat",
+   "D": "Menunggu atasan kembali",
+   "E": "Menghubungi atasan untuk konfirmasi lalu menyelesaikan"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "kata_kunci": "Profesionalisme → selesai, jujur, pihak terkait dikabari.",
+  "coret": "C (skor 1) dan B (skor 2): Mengambil keputusan di luar aturan agar cepat; Menyerahkannya kepada rekan tanpa penjelasan.",
+  "bandingkan": "A lawan E. Masih dalam wewenang, jadi selesaikan lalu lapor.",
+  "scores": {
+   "A": 5,
+   "B": 2,
+   "C": 1,
+   "D": 3,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Profesionalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PROF"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 91,
+  "cat": "TKP",
+  "stem": "Anda menerima video provokatif yang belum jelas kebenarannya. Sikap Anda ...",
+  "options": {
+   "A": "Menyebarkan dengan komentar emosional",
+   "B": "Bertanya di grup besar sambil melampirkan video",
+   "C": "Tidak menyebarkan dan menghapusnya",
+   "D": "Tidak menyebarkan, memverifikasi, mengingatkan pengirim, dan melapor ke kanal resmi",
+   "E": "Mengabaikannya"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Anti Radikalisme → tidak ikut, meluruskan, jalur resmi.",
+  "coret": "A (skor 1) dan B (skor 2): Menyebarkan dengan komentar emosional; Bertanya di grup besar sambil melampirkan video.",
+  "bandingkan": "D lawan C. Verifikasi, ingatkan pengirim, dan lapor.",
+  "scores": {
+   "A": 1,
+   "B": 2,
+   "C": 4,
+   "D": 5,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Anti Radikalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_RADIKAL"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 92,
+  "cat": "TKP",
+  "stem": "Rekan baru dari daerah lain tampak sungkan bergabung saat istirahat. Sikap Anda ...",
+  "options": {
+   "A": "Berbicara hanya dengan bahasa daerah kelompok Anda",
+   "B": "Menyapanya dan mempersilakan duduk bersama",
+   "C": "Mengajaknya bergabung, membuka obrolan yang saling mengenalkan, dan menghargai pilihannya",
+   "D": "Mengomentari logatnya sebagai bahan tertawaan",
+   "E": "Menunggu ia mendekat sendiri"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Sosial Budaya → terlibat, menghormati, merangkul.",
+  "coret": "D (skor 1) dan A (skor 2): Mengomentari logatnya sebagai bahan tertawaan; Berbicara hanya dengan bahasa daerah kelompok Anda.",
+  "bandingkan": "C lawan B. Merangkul sambil menghargai pilihannya.",
+  "scores": {
+   "A": 2,
+   "B": 4,
+   "C": 5,
+   "D": 1,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Sosial Budaya",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_SOSBUD"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 93,
+  "cat": "TKP",
+  "stem": "Seorang lansia kesulitan mengisi formulir daring. Sikap Anda ...",
+  "options": {
+   "A": "Menyuruhnya menunggu sampai sepi tanpa kepastian",
+   "B": "Mengatakan layanan hanya untuk yang bisa mengisi sendiri",
+   "C": "Memberikan panduan tertulis dan siap menjawab pertanyaan",
+   "D": "Mendampingi mengisi langkah demi langkah sambil menjaga kerahasiaan datanya",
+   "E": "Memintanya mencari bantuan keluarga"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Pelayanan Publik → tuntas, sah, tanpa pilih kasih.",
+  "coret": "B (skor 1) dan A (skor 2): Mengatakan layanan hanya untuk yang bisa mengisi sendiri; Menyuruhnya menunggu sampai sepi tanpa kepastian.",
+  "bandingkan": "D lawan C. Mendampingi langsung dan menjaga kerahasiaan data.",
+  "scores": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Pelayanan Publik",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PUBLIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 94,
+  "cat": "TKP",
+  "stem": "Dua tugas jatuh tempo bersamaan. Sikap Anda ...",
+  "options": {
+   "A": "Mengerjakan yang paling mendesak lebih dulu",
+   "B": "Meminta perpanjangan untuk keduanya",
+   "C": "Mengerjakan yang disukai saja",
+   "D": "Menyerahkan keduanya seadanya tanpa cek",
+   "E": "Menyusun prioritas menurut dampak dan tenggat, mengomunikasikannya, lalu menyelesaikan keduanya"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "kata_kunci": "Profesionalisme → selesai, jujur, pihak terkait dikabari.",
+  "coret": "D (skor 1) dan C (skor 2): Menyerahkan keduanya seadanya tanpa cek; Mengerjakan yang disukai saja.",
+  "bandingkan": "E lawan A. Ada prioritas, komunikasi, dan keduanya selesai.",
+  "scores": {
+   "A": 4,
+   "B": 3,
+   "C": 2,
+   "D": 1,
+   "E": 5
+  },
+  "steps": [],
+  "sub": "Profesionalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PROF"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 95,
+  "cat": "TKP",
+  "stem": "Dalam tim, pendapat anggota dari kelompok minoritas sering diabaikan. Sikap Anda ...",
+  "options": {
+   "A": "Meminta pendapatnya saat rapat",
+   "B": "Menyampaikan dukungan setelah rapat",
+   "C": "Mengikuti suara terbanyak tanpa membahasnya",
+   "D": "Memberi giliran bicara, menanggapi isinya, dan mengajak tim menyepakati cara diskusi yang adil",
+   "E": "Menyarankan ia diam agar rapat cepat"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Sosial Budaya → terlibat, menghormati, merangkul.",
+  "coret": "E (skor 1) dan C (skor 2): Menyarankan ia diam agar rapat cepat; Mengikuti suara terbanyak tanpa membahasnya.",
+  "bandingkan": "D lawan A. Memperbaiki cara diskusi, tidak hanya sekali memberi giliran.",
+  "scores": {
+   "A": 4,
+   "B": 3,
+   "C": 2,
+   "D": 5,
+   "E": 1
+  },
+  "steps": [],
+  "sub": "Sosial Budaya",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_SOSBUD"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 96,
+  "cat": "TKP",
+  "stem": "Antrean panjang dan seorang kenalan meminta didahulukan. Sikap Anda ...",
+  "options": {
+   "A": "Memintanya menunggu sampai atasan memutuskan",
+   "B": "Menolak dengan sopan, menjelaskan urutan antrean, dan mempercepat pelayanan bagi semua",
+   "C": "Mendahulukannya secara diam-diam",
+   "D": "Menolak dan memintanya mengambil nomor antrean",
+   "E": "Pura-pura tidak mendengar"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Pelayanan Publik → tuntas, sah, tanpa pilih kasih.",
+  "coret": "C (skor 1) dan E (skor 2): Mendahulukannya secara diam-diam; Pura-pura tidak mendengar.",
+  "bandingkan": "B lawan D. Tetap adil dan mempercepat pelayanan semua orang.",
+  "scores": {
+   "A": 3,
+   "B": 5,
+   "C": 1,
+   "D": 4,
+   "E": 2
+  },
+  "steps": [],
+  "sub": "Pelayanan Publik",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PUBLIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 97,
+  "cat": "TKP",
+  "stem": "Pekerjaan Anda selesai lebih awal. Sikap Anda ...",
+  "options": {
+   "A": "Pulang tanpa izin",
+   "B": "Menggunakan jam kerja untuk urusan pribadi",
+   "C": "Menunggu tugas diberikan",
+   "D": "Memeriksa ulang hasil, melapor, lalu membantu pekerjaan tim sesuai arahan",
+   "E": "Melapor dan meminta tugas berikutnya"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Profesionalisme → selesai, jujur, pihak terkait dikabari.",
+  "coret": "A (skor 1) dan B (skor 2): Pulang tanpa izin; Menggunakan jam kerja untuk urusan pribadi.",
+  "bandingkan": "D lawan E. Cek ulang dulu, baru membantu tim.",
+  "scores": {
+   "A": 1,
+   "B": 2,
+   "C": 3,
+   "D": 5,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Profesionalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PROF"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 98,
+  "cat": "TKP",
+  "stem": "Anda ditempatkan di daerah dengan adat yang belum dikenal. Sikap Anda ...",
+  "options": {
+   "A": "Hanya bergaul dengan sesama pendatang",
+   "B": "Mempelajari adat, bertanya kepada tokoh setempat, dan ikut kegiatan warga yang sesuai",
+   "C": "Menilai adat setempat ketinggalan zaman",
+   "D": "Bergaul seperlunya saat bekerja",
+   "E": "Mengamati kebiasaan warga lalu menyesuaikan diri"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Sosial Budaya → terlibat, menghormati, merangkul.",
+  "coret": "C (skor 1) dan A (skor 2): Menilai adat setempat ketinggalan zaman; Hanya bergaul dengan sesama pendatang.",
+  "bandingkan": "B lawan E. Aktif belajar, bertanya, dan terlibat.",
+  "scores": {
+   "A": 2,
+   "B": 5,
+   "C": 1,
+   "D": 3,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Sosial Budaya",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_SOSBUD"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 99,
+  "cat": "TKP",
+  "stem": "Rekan baru tampak bingung dengan alur kerja. Sikap Anda ...",
+  "options": {
+   "A": "Menawarkan pendampingan, menunjukkan panduan, dan memastikan ia paham tanpa mengabaikan tugas Anda",
+   "B": "Membantu jika ia bertanya",
+   "C": "Menyuruhnya belajar sendiri",
+   "D": "Membicarakan ketidakmampuannya",
+   "E": "Memberikan panduan kerja kepadanya"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "kata_kunci": "Jejaring Kerja → langsung, dua arah, sepakat.",
+  "coret": "D (skor 1) dan C (skor 2): Membicarakan ketidakmampuannya; Menyuruhnya belajar sendiri.",
+  "bandingkan": "A lawan E. Memastikan ia paham, tugas sendiri tetap aman.",
+  "scores": {
+   "A": 5,
+   "B": 3,
+   "C": 2,
+   "D": 1,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Jejaring Kerja",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_JEJARING"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 100,
+  "cat": "TKP",
+  "stem": "Anda melihat informasi keliru tentang instansi beredar di media sosial. Sikap Anda ...",
+  "options": {
+   "A": "Berdebat memakai akun pribadi",
+   "B": "Melaporkan kepada humas",
+   "C": "Menunggu klarifikasi",
+   "D": "Meneruskan unggahan itu sambil berkomentar",
+   "E": "Memverifikasi, melaporkan ke humas, dan membantu menyebarkan klarifikasi resmi"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "kata_kunci": "Teknologi Informasi dan Komunikasi → selesai, aman, sah, dicek.",
+  "coret": "D (skor 1) dan A (skor 2): Meneruskan unggahan itu sambil berkomentar; Berdebat memakai akun pribadi.",
+  "bandingkan": "E lawan B. Verifikasi, lapor, dan bantu klarifikasi resmi.",
+  "scores": {
+   "A": 2,
+   "B": 4,
+   "C": 3,
+   "D": 1,
+   "E": 5
+  },
+  "steps": [],
+  "sub": "TIK",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_TIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 101,
+  "cat": "TKP",
+  "stem": "Warga lebih nyaman memakai bahasa daerah yang Anda pahami sedikit. Sikap Anda ...",
+  "options": {
+   "A": "Menolak melayani",
+   "B": "Berusaha melayani dengan bantuan rekan penerjemah dan memastikan informasinya dipahami",
+   "C": "Memakai bahasa Indonesia sederhana secara perlahan",
+   "D": "Berbicara seadanya tanpa memastikan paham",
+   "E": "Memintanya membawa penerjemah"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Sosial Budaya → terlibat, menghormati, merangkul.",
+  "coret": "A (skor 1) dan D (skor 2): Menolak melayani; Berbicara seadanya tanpa memastikan paham.",
+  "bandingkan": "B lawan C. Memastikan warga benar-benar paham.",
+  "scores": {
+   "A": 1,
+   "B": 5,
+   "C": 4,
+   "D": 2,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Sosial Budaya",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_SOSBUD"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 102,
+  "cat": "TKP",
+  "stem": "Pemohon marah karena dokumennya terlambat. Sikap Anda ...",
+  "options": {
+   "A": "Membalas dengan nada tinggi",
+   "B": "Mendengarkan, meminta maaf, mengecek status, memberi kepastian waktu, dan menindaklanjutinya",
+   "C": "Menjelaskan penyebab keterlambatan dengan tenang",
+   "D": "Mengarahkannya ke kotak pengaduan",
+   "E": "Menyatakan itu bukan bagian Anda"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Pelayanan Publik → tuntas, sah, tanpa pilih kasih.",
+  "coret": "A (skor 1) dan E (skor 2): Membalas dengan nada tinggi; Menyatakan itu bukan bagian Anda.",
+  "bandingkan": "B lawan C. Ada empati, pengecekan, kepastian waktu, dan tindak lanjut.",
+  "scores": {
+   "A": 1,
+   "B": 5,
+   "C": 4,
+   "D": 3,
+   "E": 2
+  },
+  "steps": [],
+  "sub": "Pelayanan Publik",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PUBLIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 103,
+  "cat": "TKP",
+  "stem": "Anda diminta atasan melewati satu tahapan wajib agar cepat selesai. Sikap Anda ...",
+  "options": {
+   "A": "Menuruti sambil mengeluh",
+   "B": "Melewatinya dan memalsukan bukti",
+   "C": "Menolak dengan sopan dan menjelaskan aturannya",
+   "D": "Menjelaskan risikonya, menawarkan percepatan yang sesuai aturan, dan tetap menjalankan tahapan wajib",
+   "E": "Meminta perintah tertulis lalu memikirkannya"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Profesionalisme → selesai, jujur, pihak terkait dikabari.",
+  "coret": "B (skor 1) dan A (skor 2): Melewatinya dan memalsukan bukti; Menuruti sambil mengeluh.",
+  "bandingkan": "D lawan C. Tetap taat aturan sambil menawarkan jalan percepatan.",
+  "scores": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Profesionalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PROF"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 104,
+  "cat": "TKP",
+  "stem": "Target tim terancam karena beban seorang rekan terlalu berat. Sikap Anda ...",
+  "options": {
+   "A": "Memberi tahu pimpinan saja",
+   "B": "Membantu sebagian tugasnya setelah tugas Anda aman",
+   "C": "Fokus pada tugas sendiri",
+   "D": "Menyalahkannya di rapat",
+   "E": "Membahas bersama tim, mengatur ulang bantuan sesuai kemampuan, dan memberi tahu pimpinan"
+  },
+  "image": null,
+  "answer": "E",
+  "andalan": null,
+  "kata_kunci": "Jejaring Kerja → langsung, dua arah, sepakat.",
+  "coret": "D (skor 1) dan C (skor 2): Menyalahkannya di rapat; Fokus pada tugas sendiri.",
+  "bandingkan": "E lawan B. Solusi disepakati tim dan pimpinan tahu.",
+  "scores": {
+   "A": 3,
+   "B": 4,
+   "C": 2,
+   "D": 1,
+   "E": 5
+  },
+  "steps": [],
+  "sub": "Jejaring Kerja",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_JEJARING"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 105,
+  "cat": "TKP",
+  "stem": "Mitra kerja salah paham terhadap pesan Anda. Sikap Anda ...",
+  "options": {
+   "A": "Menyalahkan kemampuannya membaca",
+   "B": "Mengirim ulang pesan dengan penjelasan",
+   "C": "Menghubunginya, meluruskan maksud, mengonfirmasi pemahaman, dan merangkumnya secara tertulis",
+   "D": "Menunggu ia bertanya lagi",
+   "E": "Meminta orang lain menjelaskan"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Jejaring Kerja → langsung, dua arah, sepakat.",
+  "coret": "A (skor 1) dan E (skor 2): Menyalahkan kemampuannya membaca; Meminta orang lain menjelaskan.",
+  "bandingkan": "C lawan B. Ada konfirmasi pemahaman dan rangkuman tertulis.",
+  "scores": {
+   "A": 1,
+   "B": 4,
+   "C": 5,
+   "D": 3,
+   "E": 2
+  },
+  "steps": [],
+  "sub": "Jejaring Kerja",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_JEJARING"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 106,
+  "cat": "TKP",
+  "stem": "Rekan satu tim terlambat menyerahkan data yang Anda perlukan. Sikap Anda ...",
+  "options": {
+   "A": "Menghubunginya langsung, mencari tahu kendala, dan menyepakati batas waktu serta bantuan",
+   "B": "Mengingatkannya lewat pesan dengan sopan",
+   "C": "Langsung mengadukan ke atasan",
+   "D": "Menyindirnya di grup kantor",
+   "E": "Menunggu sambil mengerjakan bagian lain"
+  },
+  "image": null,
+  "answer": "A",
+  "andalan": null,
+  "kata_kunci": "Jejaring Kerja → langsung, dua arah, sepakat.",
+  "coret": "D (skor 1) dan C (skor 2): Menyindirnya di grup kantor; Langsung mengadukan ke atasan.",
+  "bandingkan": "A lawan B. Dua arah: cari kendala dan sepakati batas waktu.",
+  "scores": {
+   "A": 5,
+   "B": 4,
+   "C": 2,
+   "D": 1,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Jejaring Kerja",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_JEJARING"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 107,
+  "cat": "TKP",
+  "stem": "Kantor mengadakan perayaan keberagaman dan Anda belum mendapat peran. Sikap Anda ...",
+  "options": {
+   "A": "Hadir sebentar",
+   "B": "Memilih tidak hadir tanpa alasan",
+   "C": "Menawarkan diri, mengajak rekan dari berbagai latar, dan menghormati batas keyakinan masing-masing",
+   "D": "Hadir dan membantu bila diminta",
+   "E": "Mengkritik perayaan budaya kelompok lain"
+  },
+  "image": null,
+  "answer": "C",
+  "andalan": null,
+  "kata_kunci": "Sosial Budaya → terlibat, menghormati, merangkul.",
+  "coret": "E (skor 1) dan B (skor 2): Mengkritik perayaan budaya kelompok lain; Memilih tidak hadir tanpa alasan.",
+  "bandingkan": "C lawan D. Proaktif dan merangkul semua latar.",
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 5,
+   "D": 4,
+   "E": 1
+  },
+  "steps": [],
+  "sub": "Sosial Budaya",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_SOSBUD"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 108,
+  "cat": "TKP",
+  "stem": "Warga datang lima menit sebelum loket tutup dengan berkas kurang satu. Sikap Anda ...",
+  "options": {
+   "A": "Meminta ia bertanya kepada petugas keamanan",
+   "B": "Memproses tanpa berkas itu agar ia cepat pergi",
+   "C": "Menjelaskan kekurangannya dan meminta ia kembali besok",
+   "D": "Menjelaskan kekurangannya, memberi catatan cara melengkapi, dan memproses tahap yang sudah bisa sesuai aturan",
+   "E": "Memintanya datang lain kali karena loket hampir tutup"
+  },
+  "image": null,
+  "answer": "D",
+  "andalan": null,
+  "kata_kunci": "Pelayanan Publik → tuntas, sah, tanpa pilih kasih.",
+  "coret": "B (skor 1) dan E (skor 2): Memproses tanpa berkas itu agar ia cepat pergi; Memintanya datang lain kali karena loket hampir tutup.",
+  "bandingkan": "D lawan C. Selain menjelaskan, ia membantu dan memproses tahap yang bisa.",
+  "scores": {
+   "A": 3,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 2
+  },
+  "steps": [],
+  "sub": "Pelayanan Publik",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_PUBLIK"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 109,
+  "cat": "TKP",
+  "stem": "Seorang teman mulai menutup diri dan mendukung paham ekstrem. Sikap Anda ...",
+  "options": {
+   "A": "Memperoloknya di depan umum",
+   "B": "Mengajaknya berdialog dengan empati, melibatkan keluarga atau pihak kompeten, dan melapor bila ada ancaman",
+   "C": "Mengajaknya berbicara dan memberi sumber tepercaya",
+   "D": "Menjauhinya sama sekali",
+   "E": "Menunggu perubahannya"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Anti Radikalisme → tidak ikut, meluruskan, jalur resmi.",
+  "coret": "A (skor 1) dan D (skor 2): Memperoloknya di depan umum; Menjauhinya sama sekali.",
+  "bandingkan": "B lawan C. Empati, libatkan pihak kompeten, waspada ancaman.",
+  "scores": {
+   "A": 1,
+   "B": 5,
+   "C": 4,
+   "D": 2,
+   "E": 3
+  },
+  "steps": [],
+  "sub": "Anti Radikalisme",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_RADIKAL"
+  ],
+  "budget": 47
+ },
+ {
+  "id": 110,
+  "cat": "TKP",
+  "stem": "Anda ditugaskan bekerja sama dengan instansi yang prosedurnya berbeda. Sikap Anda ...",
+  "options": {
+   "A": "Memaksakan prosedur instansi sendiri",
+   "B": "Mempelajari prosedur keduanya, menyepakati alur dan narahubung, serta mengevaluasi berkala",
+   "C": "Menunggu mereka mengusulkan alur",
+   "D": "Menghindari komunikasi kecuali mendesak",
+   "E": "Meminta penjelasan prosedur mereka dan menyesuaikan"
+  },
+  "image": null,
+  "answer": "B",
+  "andalan": null,
+  "kata_kunci": "Jejaring Kerja → langsung, dua arah, sepakat.",
+  "coret": "D (skor 1) dan A (skor 2): Menghindari komunikasi kecuali mendesak; Memaksakan prosedur instansi sendiri.",
+  "bandingkan": "B lawan E. Ada kesepakatan alur, narahubung, dan evaluasi.",
+  "scores": {
+   "A": 2,
+   "B": 5,
+   "C": 3,
+   "D": 1,
+   "E": 4
+  },
+  "steps": [],
+  "sub": "Jejaring Kerja",
+  "tricks": [
+   "TKP_CEPAT",
+   "TKP_JEJARING"
+  ],
+  "budget": 47
+ }
+]

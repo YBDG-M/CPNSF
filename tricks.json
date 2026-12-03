@@ -1,0 +1,897 @@
+{
+ "ringkas": {
+  "rumus": "Cek perintah → Coret yang salah → Bandingkan 2 terbaik.",
+  "empat_langkah": [
+   "Cek perintah: biasa, KECUALI/BUKAN, atau negasi ganda.",
+   "Cari kata kunci: apa sebenarnya yang ditanyakan.",
+   "Coret: buang opsi yang melanggar aturan, pola, atau syarat.",
+   "Bandingkan 2 terbaik: pilih yang paling lengkap dan paling kecil celahnya."
+  ],
+  "label_twk": "TRIK = bisa disaring dengan logika; HAFALAN = trik saja tidak cukup; TRIK + HAFALAN = perlu keduanya."
+ },
+ "sections": [
+  {
+   "id": "umum",
+   "title": "Umum",
+   "emoji": "🧭",
+   "items": [
+    {
+     "id": "STRATEGI",
+     "title": "Strategi umum & waktu",
+     "rule": "Jangan kosongkan jawaban; soal lama ditandai, dilewati, lalu dikembali.",
+     "tip": "Latih disiplin waktu: lewati soal yang menahan lebih lama dari jatah, kembali di akhir.",
+     "points": [
+      "SKD 2024: 100 menit untuk 110 soal (TWK 30, TIU 35, TKP 45).",
+      "Salah di TWK dan TIU tidak mengurangi nilai; TKP setiap jawaban mendapat poin 1–5. Jadi: jangan kosong.",
+      "Targetkan nilai jauh di atas ambang batas. Cek pengumuman terbaru untuk ambang resmi."
+     ],
+     "table": {
+      "headers": [
+       "Tes",
+       "Soal",
+       "Nilai per soal",
+       "Ambang (2023–2024)",
+       "Saran waktu"
+      ],
+      "rows": [
+       [
+        "TWK",
+        "30",
+        "Benar 5, salah/kosong 0",
+        "65 (13 soal benar)",
+        "20 menit"
+       ],
+       [
+        "TIU",
+        "35",
+        "Benar 5, salah/kosong 0",
+        "80 (16 soal benar)",
+        "45 menit"
+       ],
+       [
+        "TKP",
+        "45",
+        "1–5, kosong 0",
+        "166 (rata-rata ±3,7/soal)",
+        "35 menit"
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "T_PERINTAH",
+     "title": "Langkah 0: cek perintah (3 detik pertama)",
+     "rule": "Baca dulu jenis perintahnya sebelum membaca opsi.",
+     "tip": "Garis bawahi kata KECUALI / BUKAN / TIDAK sebelum mencoret opsi.",
+     "points": [
+      "Biasa (paling tepat, kesimpulan pasti): coret opsi yang menyalahi aturan atau syarat.",
+      "Membalik (KECUALI, BUKAN, TIDAK MUNGKIN, PALING TIDAK TEPAT): coret yang sesuai, sisakan yang menyimpang.",
+      "Negasi ganda (tidak ... bukan ...): coret pasangan kata penyangkal agar maknanya lurus."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "T_DUA_OPSI",
+     "title": "Tinggal 2 opsi?",
+     "rule": "Cari bedanya, lalu pilih yang paling lengkap dan paling kecil celahnya.",
+     "tip": "Saat ragu di dua opsi, bandingkan: tanggung jawab, kepatuhan prosedur, kelengkapan dampak.",
+     "points": [
+      "Cari beda: tanggung jawab, kepatuhan prosedur, atau kelengkapan dampak.",
+      "Pilih yang paling lengkap menjawab soal dan paling kecil celah masalahnya."
+     ],
+     "table": null,
+     "example": null
+    }
+   ]
+  },
+  {
+   "id": "twk",
+   "title": "A. TWK",
+   "emoji": "🇮🇩",
+   "items": [
+    {
+     "id": "TWK_KASUS",
+     "title": "Kasus nilai kebangsaan, aturan, dan pasal",
+     "rule": "Cari nilai yang ditanyakan, coret yang menyimpang, pilih yang langsung menjawab kasus.",
+     "tip": "Tulis dulu nilai yang ditanyakan (persatuan? keadilan? integritas?) sebelum membaca opsi.",
+     "points": [
+      "Tentukan jenis soal: kasus, fakta/hafalan, atau bahasa.",
+      "Kasus: cari nilai yang ditanyakan, lalu saring dengan tabel."
+     ],
+     "table": {
+      "headers": [
+       "CORET",
+       "PILIH"
+      ],
+      "rows": [
+       [
+        "Memaksakan kehendak sepihak",
+        "Menjaga keadilan"
+       ],
+       [
+        "Mengabaikan musyawarah",
+        "Menjaga aturan dan kesepakatan bersama"
+       ],
+       [
+        "Membenarkan diskriminasi atau pelanggaran hukum",
+        "Menjawab langsung masalah di kasus"
+       ],
+       [
+        "Benar secara umum tetapi tidak menyentuh dilema (ditanya persatuan, dijawab kecepatan kerja)",
+        "Sesuai dengan nilai yang ditanyakan"
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "TWK_SILA",
+     "title": "Kunci 5 sila Pancasila",
+     "rule": "Hubungkan kata kunci kasus dengan sila yang tepat.",
+     "tip": "Hafalkan satu kata kunci tiap sila: toleransi, martabat, persatuan, musyawarah, pemerataan.",
+     "points": [],
+     "table": {
+      "headers": [
+       "Sila",
+       "Bunyi",
+       "Kata kunci"
+      ],
+      "rows": [
+       [
+        "1",
+        "Ketuhanan Yang Maha Esa",
+        "Spiritualitas, kebebasan beragama, toleransi"
+       ],
+       [
+        "2",
+        "Kemanusiaan yang Adil dan Beradab",
+        "Martabat manusia, keadilan, etika"
+       ],
+       [
+        "3",
+        "Persatuan Indonesia",
+        "Nasionalisme inklusif, persatuan dalam keberagaman"
+       ],
+       [
+        "4",
+        "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+        "Demokrasi, musyawarah, perwakilan"
+       ],
+       [
+        "5",
+        "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+        "Pemerataan dan kesejahteraan"
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "TWK_BAHASA",
+     "title": "Bahasa Indonesia: coret kalimat yang bermasalah",
+     "rule": "Coret kalimat boros, tidak baku/salah imbuhan, atau rancu.",
+     "tip": "Periksa kata demi kata: satu kata tidak baku sudah cukup untuk mencoret opsi.",
+     "points": [
+      "Boros kata: saling bantu-membantu, sangat ... sekali, agar supaya.",
+      "Salah imbuhan, tanda baca, atau tidak baku: merubah (yang benar mengubah), praktek (yang benar praktik).",
+      "Rancu atau bisa dibaca dua arti.",
+      "Kecuali jika soal justru meminta kalimat tidak efektif atau tidak baku."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TWK_BACAAN",
+     "title": "Bacaan: ide pokok dan simpulan",
+     "rule": "Ide pokok ada di kalimat pertama dan terakhir paragraf.",
+     "tip": "Lihat kata penanda seperti 'Karena itu' di akhir paragraf: biasanya itu ide pokoknya.",
+     "points": [
+      "Ide pokok: baca kalimat pertama dan terakhir tiap paragraf.",
+      "Simpulan: harus mencakup seluruh bacaan, tanpa menambah informasi baru.",
+      "Coret opsi yang terlalu sempit, terlalu luas, atau bertentangan dengan teks."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TWK_TANGGAL",
+     "title": "Hafalan 1: tanggal penting",
+     "rule": "Hafalan: urutkan peristiwa dalam garis waktu.",
+     "tip": "Buat garis waktu 1908 → 1998 dan ulangi 5 menit tiap hari.",
+     "points": [],
+     "table": {
+      "headers": [
+       "Waktu",
+       "Peristiwa"
+      ],
+      "rows": [
+       [
+        "20 Mei 1908",
+        "Budi Utomo berdiri (Hari Kebangkitan Nasional)"
+       ],
+       [
+        "28 Oktober 1928",
+        "Sumpah Pemuda"
+       ],
+       [
+        "29 Mei – 1 Juni 1945",
+        "Sidang I BPUPKI (ketua Radjiman Wedyodiningrat): dasar negara"
+       ],
+       [
+        "1 Juni 1945",
+        "Pidato Soekarno tentang Pancasila"
+       ],
+       [
+        "22 Juni 1945",
+        "Piagam Jakarta oleh Panitia Sembilan"
+       ],
+       [
+        "10–17 Juli 1945",
+        "Sidang II BPUPKI: rancangan UUD"
+       ],
+       [
+        "7 Agustus 1945",
+        "PPKI dibentuk (ketua Soekarno, wakil Hatta)"
+       ],
+       [
+        "17 Agustus 1945",
+        "Proklamasi Kemerdekaan"
+       ],
+       [
+        "18 Agustus 1945",
+        "PPKI: sahkan UUD, pilih Presiden dan Wakil Presiden, sepakati komite nasional"
+       ],
+       [
+        "19 Agustus 1945",
+        "PPKI: bagi 8 provinsi, bentuk kementerian"
+       ],
+       [
+        "27 Desember 1949",
+        "Belanda mengakui kedaulatan (hasil KMB)"
+       ],
+       [
+        "17 Agustus 1950",
+        "Kembali ke NKRI dari RIS"
+       ],
+       [
+        "18–24 April 1955",
+        "Konferensi Asia Afrika di Bandung"
+       ],
+       [
+        "5 Juli 1959",
+        "Dekrit Presiden: kembali ke UUD 1945"
+       ],
+       [
+        "11 Maret 1966",
+        "Supersemar"
+       ],
+       [
+        "21 Mei 1998",
+        "Soeharto berhenti, awal Reformasi"
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "TWK_PEMBUKAAN",
+     "title": "Hafalan 2: Pembukaan UUD 1945",
+     "rule": "Hafalkan inti tiap alinea; tujuan negara ada di alinea 4.",
+     "tip": "Ingat empat tujuan negara di alinea 4 untuk soal KECUALI.",
+     "points": [
+      "Amandemen UUD 1945: 4 kali (1999, 2000, 2001, 2002)."
+     ],
+     "table": {
+      "headers": [
+       "Alinea",
+       "Inti"
+      ],
+      "rows": [
+       [
+        "1",
+        "Kemerdekaan hak segala bangsa; penjajahan harus dihapuskan"
+       ],
+       [
+        "2",
+        "Perjuangan sampai ke pintu gerbang kemerdekaan"
+       ],
+       [
+        "3",
+        "Rahmat Allah dan pernyataan kemerdekaan"
+       ],
+       [
+        "4",
+        "Tujuan negara (melindungi, menyejahterakan, mencerdaskan, ikut menjaga ketertiban dunia) dan dasar negara"
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "TWK_PASAL",
+     "title": "Hafalan 3: pasal penting",
+     "rule": "Hafalkan pasangan nomor pasal dan isinya.",
+     "tip": "Buat kartu: nomor pasal di depan, isi di belakang.",
+     "points": [],
+     "table": {
+      "headers": [
+       "Pasal",
+       "Isi"
+      ],
+      "rows": [
+       [
+        "1",
+        "(1) Negara kesatuan berbentuk republik; (2) kedaulatan di tangan rakyat; (3) negara hukum"
+       ],
+       [
+        "7",
+        "Masa jabatan Presiden 5 tahun, dapat dipilih kembali satu kali"
+       ],
+       [
+        "18",
+        "Pemerintahan daerah"
+       ],
+       [
+        "27",
+        "Persamaan di depan hukum, pekerjaan layak, bela negara"
+       ],
+       [
+        "28, 28A–28J",
+        "Kebebasan berserikat dan hak asasi manusia"
+       ],
+       [
+        "29",
+        "Agama"
+       ],
+       [
+        "30",
+        "Pertahanan dan keamanan"
+       ],
+       [
+        "31–32",
+        "Pendidikan dan kebudayaan"
+       ],
+       [
+        "33–34",
+        "Perekonomian; fakir miskin dan jaminan sosial"
+       ],
+       [
+        "35, 36, 36A, 36B",
+        "Bendera, bahasa, lambang negara, lagu kebangsaan"
+       ],
+       [
+        "37",
+        "Perubahan UUD; bentuk NKRI tidak dapat diubah"
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "TWK_LEMBAGA",
+     "title": "Hafalan 4: lembaga negara",
+     "rule": "Kenali tugas utama tiap lembaga; bedakan MK dan MA.",
+     "tip": "Ingat: MK menguji UU terhadap UUD; MA menguji aturan di bawah UU terhadap UU.",
+     "points": [],
+     "table": {
+      "headers": [
+       "Lembaga",
+       "Tugas utama"
+      ],
+      "rows": [
+       [
+        "MPR",
+        "Mengubah dan menetapkan UUD, melantik Presiden dan Wakil Presiden"
+       ],
+       [
+        "DPR",
+        "Legislasi, anggaran, pengawasan"
+       ],
+       [
+        "DPD",
+        "Mewakili daerah, terutama urusan otonomi dan hubungan pusat-daerah"
+       ],
+       [
+        "Presiden",
+        "Memegang kekuasaan pemerintahan"
+       ],
+       [
+        "MA",
+        "Kasasi; menguji peraturan di bawah UU terhadap UU"
+       ],
+       [
+        "MK",
+        "Menguji UU terhadap UUD, sengketa lembaga negara, pembubaran parpol, sengketa hasil pemilu"
+       ],
+       [
+        "KY",
+        "Mengusulkan calon hakim agung, menjaga kehormatan hakim"
+       ],
+       [
+        "BPK",
+        "Memeriksa keuangan negara"
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "TWK_KISI",
+     "title": "Kisi-kisi TWK",
+     "rule": "Pilar Negara paling banyak (10–12 soal).",
+     "tip": "Prioritaskan belajar sesuai porsi soal.",
+     "points": [
+      "Porsi hanya perkiraan latihan."
+     ],
+     "table": {
+      "headers": [
+       "Aspek",
+       "Fokus",
+       "Perkiraan"
+      ],
+      "rows": [
+       [
+        "Pilar Negara",
+        "Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika",
+        "10–12"
+       ],
+       [
+        "Nasionalisme",
+        "Mengutamakan kepentingan bangsa dengan tetap menjaga identitas nasional",
+        "5–6"
+       ],
+       [
+        "Integritas",
+        "Jujur, tangguh, berkomitmen, konsisten, antikorupsi dan penyalahgunaan wewenang",
+        "5–6"
+       ],
+       [
+        "Bela Negara",
+        "Peran aktif menjaga keberadaan, kedaulatan, dan ketahanan negara",
+        "4–5"
+       ],
+       [
+        "Bahasa Negara",
+        "Ejaan (EYD V), kata baku, kalimat efektif, makna bacaan",
+        "3–4"
+       ]
+      ]
+     },
+     "example": null
+    }
+   ]
+  },
+  {
+   "id": "tiu",
+   "title": "B. TIU",
+   "emoji": "🧠",
+   "items": [
+    {
+     "id": "TIU_SILOGISME",
+     "title": "Silogisme: rumus pasti",
+     "rule": "Cocokkan pola premis dengan tabel; hati-hati jebakan membalik.",
+     "tip": "Ubah kalimat jadi simbol A, B, C lebih dulu, lalu cocokkan dengan tabel.",
+     "points": [
+      "Jebakan: 'Jika A maka B' tidak berarti 'Jika B maka A'. 'B terjadi' belum tentu A terjadi."
+     ],
+     "table": {
+      "headers": [
+       "Premis",
+       "Kesimpulan"
+      ],
+      "rows": [
+       [
+        "Jika A maka B. A terjadi.",
+        "B"
+       ],
+       [
+        "Jika A maka B. B tidak terjadi.",
+        "Bukan A"
+       ],
+       [
+        "Jika A maka B. Jika B maka C.",
+        "Jika A maka C"
+       ],
+       [
+        "Semua A adalah B. Semua B adalah C.",
+        "Semua A adalah C"
+       ],
+       [
+        "Semua A adalah B. Sebagian C adalah A.",
+        "Sebagian C adalah B"
+       ],
+       [
+        "Semua A adalah B. Tidak ada B yang C.",
+        "Tidak ada A yang C"
+       ],
+       [
+        "Sebagian A adalah B. Sebagian B adalah C.",
+        "Tidak dapat disimpulkan hubungan A dan C"
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "TIU_ANALOGI",
+     "title": "Analogi kata",
+     "rule": "Buat satu kalimat hubungan, pakai kalimat sama untuk semua opsi.",
+     "tip": "Tulis kalimat '[A] digunakan untuk [B]' dan uji tiap opsi; urutan terbalik = salah.",
+     "points": [
+      "Buat 1 kalimat pendek: '[A] digunakan untuk [B]' atau '[A] bagian dari [B]'.",
+      "Pakai kalimat yang sama pada setiap opsi.",
+      "Coret yang beda jenis hubungan atau urutannya terbalik."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TIU_ANALITIS",
+     "title": "Penalaran analitis (urutan, jadwal, posisi)",
+     "rule": "Kerjakan syarat paling mengunci lebih dulu.",
+     "tip": "Mulai dari syarat posisi pasti / di ujung / tepat di sebelah, bukan dari syarat yang longgar.",
+     "points": [
+      "Kerjakan dulu syarat paling mengunci: posisi pasti, tepat di sebelah, tidak bersebelahan, di ujung.",
+      "Coret opsi A–E yang melanggar syarat itu.",
+      "Baru susun skenario untuk sisanya."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TIU_DERET",
+     "title": "Deret angka",
+     "rule": "Cek selisih, lalu selisih dari selisih, lalu pisahkan ganjil–genap.",
+     "tip": "Urutan cek: selisih → selisih dari selisih → ganjil/genap → perkalian.",
+     "points": [
+      "Hitung selisih antarangka berurutan.",
+      "Tidak sama? Cek selisih dari selisih.",
+      "Masih buntu? Pisahkan suku urutan ganjil (ke-1, 3, 5) dan genap (ke-2, 4, 6)."
+     ],
+     "table": null,
+     "example": "2, 10, 4, 20, 6, 30 → ganjil 2, 4, 6; genap 10, 20, 30."
+    },
+    {
+     "id": "TIU_CERITA",
+     "title": "Soal cerita dan perbandingan",
+     "rule": "Cek arah, samakan satuan, hitung sampai tuntas.",
+     "tip": "Sebelum menghitung, tebak dulu: hasil harus lebih besar atau lebih kecil? Coret yang berlawanan.",
+     "points": [
+      "Arah: hasil harus lebih besar atau lebih kecil? Coret yang berlawanan.",
+      "Satuan: samakan dulu (menit–jam, gram–kg, rupiah–ribuan).",
+      "Tuntas: hitung sampai yang ditanya (diskon, pajak, persentase, selisih)."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TIU_RUMUS",
+     "title": "Rumus hitung wajib",
+     "rule": "Hafalkan 10 rumus dan pecahan cepat.",
+     "tip": "Latih rumus ini sampai bisa tanpa melihat catatan.",
+     "points": [
+      "Pecahan cepat: 1/2 = 50%, 1/4 = 25%, 1/5 = 20%, 1/8 = 12,5%, 1/3 ≈ 33,3%."
+     ],
+     "table": {
+      "headers": [
+       "Materi",
+       "Rumus",
+       "Contoh"
+      ],
+      "rows": [
+       [
+        "Persen",
+        "bagian ÷ total × 100%",
+        "15 dari 60 = 25%"
+       ],
+       [
+        "Diskon bertingkat",
+        "harga × sisa 1 × sisa 2",
+        "20% lalu 10%: × 0,8 × 0,9 = total diskon 28%"
+       ],
+       [
+        "Untung",
+        "(jual − beli) ÷ beli × 100%",
+        "beli 80, jual 100: 25%"
+       ],
+       [
+        "Senilai",
+        "a1 ÷ b1 = a2 ÷ b2",
+        "3 buku 12 ribu, 5 buku 20 ribu"
+       ],
+       [
+        "Berbalik nilai",
+        "a1 × b1 = a2 × b2",
+        "6 orang 10 hari, 12 orang 5 hari"
+       ],
+       [
+        "Kecepatan",
+        "jarak = kecepatan × waktu",
+        "60 km/jam × 2 jam = 120 km"
+       ],
+       [
+        "Berpapasan",
+        "waktu = jarak ÷ (v1 + v2)",
+        "150 ÷ (60 + 40) = 1,5 jam"
+       ],
+       [
+        "Menyusul",
+        "waktu = selisih jarak ÷ selisih kecepatan",
+        "30 ÷ (60 − 45) = 2 jam"
+       ],
+       [
+        "Kerja bersama",
+        "1/t = 1/a + 1/b",
+        "3 jam dan 6 jam: bersama 2 jam"
+       ],
+       [
+        "Rata-rata gabungan",
+        "(n1 × r1 + n2 × r2) ÷ (n1 + n2)",
+        "10 orang 70, 30 orang 90: 85"
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "TIU_KUANTITATIF",
+     "title": "Perbandingan kuantitatif (X dan Y)",
+     "rule": "Jika ada variabel, coba angka positif, nol, negatif, dan pecahan.",
+     "tip": "Kalau hasil perbandingan berubah-ubah saat dicoba, jawabannya 'tidak dapat ditentukan'.",
+     "points": [
+      "Pilihan biasanya: X > Y, X < Y, X = Y, atau tidak dapat ditentukan.",
+      "Coba angka positif, nol, negatif, dan pecahan yang diizinkan soal.",
+      "Hasil perbandingan berubah-ubah → tidak dapat ditentukan."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TIU_FIGURAL",
+     "title": "Figural (analogi & serial gambar)",
+     "rule": "Pilih 1 unsur saja, amati perubahannya, coret opsi yang tidak mengikuti.",
+     "tip": "Fokus satu unsur per percobaan: arah panah, jumlah titik, atau posisi bidang hitam.",
+     "points": [
+      "Pilih 1 unsur saja: arah panah, jumlah titik, atau posisi bidang hitam.",
+      "Amati perubahannya dari gambar 1 ke gambar 2.",
+      "Coret opsi yang tidak mengikuti perubahan itu, lalu cek unsur berikutnya."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TIU_FIGURAL_BEDA",
+     "title": "Figural ketidaksamaan",
+     "rule": "Cari ciri yang dimiliki semua gambar kecuali satu.",
+     "tip": "Cek berurutan: jumlah sisi, jumlah elemen, arah putar, simetri, arsiran.",
+     "points": [
+      "Cari ciri yang dimiliki semua gambar kecuali satu.",
+      "Cek: jumlah sisi, jumlah elemen, arah putar, simetri, arsiran.",
+      "Bedakan rotasi (diputar) dengan pencerminan (dibalik)."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TIU_KISI",
+     "title": "Kisi-kisi TIU",
+     "rule": "Numerik paling banyak (12–13 soal).",
+     "tip": "Prioritaskan numerik dan verbal.",
+     "points": [
+      "Porsi hanya perkiraan latihan."
+     ],
+     "table": {
+      "headers": [
+       "Kemampuan",
+       "Submateri",
+       "Perkiraan"
+      ],
+      "rows": [
+       [
+        "Verbal",
+        "Analogi, silogisme, analitis",
+        "11–12"
+       ],
+       [
+        "Numerik",
+        "Berhitung, deret angka, perbandingan kuantitatif X dan Y, soal cerita",
+        "12–13"
+       ],
+       [
+        "Figural",
+        "Analogi gambar, ketidaksamaan, serial",
+        "10–12"
+       ]
+      ]
+     },
+     "example": null
+    }
+   ]
+  },
+  {
+   "id": "tkp",
+   "title": "C. TKP",
+   "emoji": "🤝",
+   "items": [
+    {
+     "id": "TKP_CEPAT",
+     "title": "TKP: cara cepat memilih sikap terkuat",
+     "rule": "Kenali aspek, coret yang pasif/menyalahkan/melanggar, pilih yang aktif sesuai wewenang.",
+     "tip": "Jangan pilih 'lapor atasan' bila kamu sendiri bisa menyelesaikan sesuai wewenang.",
+     "points": [
+      "Kenali aspek yang diuji.",
+      "Coret sikap pasif, menyalahkan, atau melanggar aturan.",
+      "Pilih yang bertindak sendiri sesuai wewenang, tuntas, dan berdampak baik."
+     ],
+     "table": {
+      "headers": [
+       "Cenderung skor 1–2 (coret dulu)",
+       "Cenderung skor 4–5 (utamakan)"
+      ],
+      "rows": [
+       [
+        "Menyalahkan orang lain, atasan, rekan, atau sistem",
+        "Aktif dan solutif sesuai batas wewenang"
+       ],
+       [
+        "Lepas tangan, mengabaikan masalah, menunda tanpa alasan",
+        "Menjaga aturan, etika, dan pelayanan"
+       ],
+       [
+        "Melanggar kejujuran atau aturan",
+        "Memikirkan dampak ke rekan dan masyarakat"
+       ]
+      ]
+     },
+     "example": "Warga datang saat jam layanan hampir habis, berkas kurang satu. Terkuat: jelaskan kekurangan, bantu cara melengkapi, proses sesuai prosedur. Terlemah: menolak karena jam hampir habis."
+    },
+    {
+     "id": "TKP_PUBLIK",
+     "title": "Aspek Pelayanan Publik",
+     "rule": "Warga dilayani sampai tuntas, caranya sah, tanpa pilih kasih.",
+     "tip": "Pilih: urusan warga beres hari itu secara sah. Coret: menolak, mengoper, suruh datang lagi, terima hadiah.",
+     "points": [
+      "Pilih (5): urusan warga beres hari itu, caranya sah, tanpa pilih kasih.",
+      "Coret dulu: menolak, mengoper, suruh datang lagi, terima hadiah."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TKP_JEJARING",
+     "title": "Aspek Jejaring Kerja",
+     "rule": "Hubungi langsung, dua arah, sepakati jalan keluar.",
+     "tip": "Pilih yang menghubungi langsung dan menyepakati solusi; coret menyimpan info, menunggu, lempar ke atasan.",
+     "points": [
+      "Pilih (5): hubungi langsung, dua arah, sepakati jalan keluar.",
+      "Coret dulu: menyimpan info, menunggu, lempar ke atasan."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TKP_SOSBUD",
+     "title": "Aspek Sosial Budaya",
+     "rule": "Ikut terlibat, menghormati, merangkul semua.",
+     "tip": "Pilih yang merangkul dan menghormati perbedaan; coret menjauh, mengejek, ikut suara terbanyak.",
+     "points": [
+      "Pilih (5): ikut terlibat, menghormati, merangkul semua.",
+      "Coret dulu: menjauh, mengejek, ikut suara terbanyak."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TKP_TIK",
+     "title": "Aspek TIK",
+     "rule": "Tugas selesai, aman dan sah, hasil dicek.",
+     "tip": "Pilih yang aman, sah, dan hasilnya dicek; coret menolak teknologi, cara tidak sah, menunda.",
+     "points": [
+      "Pilih (5): tugas selesai, aman dan sah, hasil dicek.",
+      "Coret dulu: menolak teknologi, cara tidak sah, menunda."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TKP_PROF",
+     "title": "Aspek Profesionalisme",
+     "rule": "Masalah selesai, jujur, orang terkait dikabari.",
+     "tip": "Pilih yang menuntaskan tugas dengan jujur dan memberi kabar; coret curang, menutupi salah, lepas tangan.",
+     "points": [
+      "Pilih (5): masalah selesai, jujur, orang terkait dikabari.",
+      "Coret dulu: curang, menutupi salah, lepas tangan."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TKP_RADIKAL",
+     "title": "Aspek Anti Radikalisme",
+     "rule": "Tidak ikut, meluruskan dengan tenang, lewat jalur resmi.",
+     "tip": "Pilih yang tidak ikut, meluruskan tenang, dan lapor lewat jalur resmi; coret ikut, membiarkan, terlalu keras, menghindar.",
+     "points": [
+      "Pilih (5): tidak ikut, meluruskan dengan tenang, lewat jalur resmi.",
+      "Coret dulu: ikut, membiarkan, terlalu keras, menghindar."
+     ],
+     "table": null,
+     "example": null
+    },
+    {
+     "id": "TKP_KATA_KUNCI",
+     "title": "Awas jebakan kata kunci TKP",
+     "rule": "Kata yang tampak benar bisa lemah jika konteksnya salah.",
+     "tip": "Sebelum memilih opsi 'lapor atasan' atau 'beres hari itu', cek syaratnya dulu.",
+     "points": [],
+     "table": {
+      "headers": [
+       "Kata kunci",
+       "Cek dulu"
+      ],
+      "rows": [
+       [
+        "Lapor atasan",
+        "Tepat jika masalah di luar wewenangmu atau berisiko besar. Lemah jika bisa kamu selesaikan sendiri."
+       ],
+       [
+        "Beres hari itu",
+        "Tepat hanya jika caranya sesuai aturan."
+       ],
+       [
+        "Musyawarah",
+        "Bukan jalan keluar untuk menutupi pelanggaran hukum."
+       ],
+       [
+        "Membantu rekan",
+        "Tepat jika tugas utamamu tidak terbengkalai."
+       ]
+      ]
+     },
+     "example": null
+    },
+    {
+     "id": "TKP_KISI",
+     "title": "Kisi-kisi TKP",
+     "rule": "Perkiraan 7–8 soal per aspek.",
+     "tip": "Latih keenam aspek secara merata.",
+     "points": [],
+     "table": {
+      "headers": [
+       "Aspek",
+       "Fokus"
+      ],
+      "rows": [
+       [
+        "Pelayanan Publik",
+        "Ramah, responsif, solutif, memenuhi kebutuhan sesuai tugas dan aturan"
+       ],
+       [
+        "Jejaring Kerja",
+        "Membina hubungan, berbagi informasi, berkolaborasi"
+       ],
+       [
+        "Sosial Budaya",
+        "Toleransi, empati, adaptasi di masyarakat majemuk"
+       ],
+       [
+        "TIK",
+        "Teknologi tepat guna untuk kinerja, keamanan dan etika informasi"
+       ],
+       [
+        "Profesionalisme",
+        "Tanggung jawab, disiplin, etos kerja, skala prioritas, integritas"
+       ],
+       [
+        "Anti Radikalisme",
+        "Sikap moderat, menolak intoleransi dan kekerasan, menjaga persatuan"
+       ]
+      ]
+     },
+     "example": null
+    }
+   ]
+  }
+ ]
+}
